@@ -74,124 +74,124 @@ export const LEAFTHROUGH_PAGES: Record<Locale, LeafThroughPage[]> = {
     {
       "src": "/pages/ID/01.webp",
       "alt": "AGRI Issue 01, ID page 1",
-      "text": "ISSUE 01 · 2026\nB2B EXPORT EDITION\nAGRI\n\nSUMBER DAYA ALAM INDONESIA BERKUALITAS TINGGI\n\n✦\nExport-Grade Purity\nCOA-verified commodities from certified Indonesian sources.\n\nMenghadirkan Sumber Daya Alam Indonesia untuk Dunia\n\nBuka Edisi 01 →"
+      "text": "EDISI 01 · 2026\nEDISI EKSPOR B2B\nAGRI\n\nSUMBER DAYA ALAM INDONESIA BERKUALITAS TINGGI\n\n✦\nKemurnian Standar Ekspor\nKomoditas terverifikasi COA dari sumber resmi Indonesia.\n\nMenghadirkan Sumber Daya Alam Indonesia untuk Dunia\n\nBuka Edisi 01 →"
     },
     {
       "src": "/pages/ID/02.webp",
       "alt": "AGRI Issue 01, ID page 2",
-      "text": "CONTENTS & INDEX\nEN · ID · CN\nInside Issue 01\n\nClick any section below to flip directly to the specification sheet, capacity metrics, or interactive container calculator.\n\n01\nAbout\np. 02–03 →\n02\nNumbers\np. 04–05 →\n03\nBriquettes & Patchouli\np. 06–07 →\n04\nClove, Teak & Timber\np. 08–09 →\n05\nCompliance & Calc\np. 10–11 →\n06\nBack Cover\np. 12 →\nDIRECT B2B PROCUREMENT\n\nNeed a custom OEM quotation or laboratory sample? Open our export desk anytime.\n\nMinta Penawaran →\nAGRI · INDEX\n02"
+      "text": "DAFTAR ISI & INDEKS\nEN · ID · CN\nIsi Edisi 01\n\nKlik bagian mana saja untuk langsung menuju lembar spesifikasi, kapasitas ekspor, atau kalkulator kontainer.\n\n01\nTentang Kami\np. 02–03 →\n02\nKapasitas Angka\np. 04–05 →\n03\nBriket & Nilam\np. 06–07 →\n04\nCengkeh, Daun Jati & Kayu\np. 08–09 →\n05\nKepatuhan & Kalkulator\np. 10–11 →\n06\nSampul Belakang\np. 12 →\nPENGADAAN B2B LANGSUNG\n\nButuh penawaran OEM khusus atau sampel uji lab? Hubungi tim ekspor kami kapan saja.\n\nMinta Penawaran →\nAGRI · INDEKS\n02"
     },
     {
       "src": "/pages/ID/03.webp",
       "alt": "AGRI Issue 01, ID page 3",
-      "text": "ABOUT US\nIndonesian Natural Resources & Export Specialist\n\nAGRI operates as a B2B exporter, manufacturer, and trusted commodity aggregator across Indonesia. We connect global importers in perfumery, shisha/BBQ, food packaging, and architecture directly with verified Indonesian origins.\n\n100%\nPURE\n1,500+\nPartner Farmers & Artisans\n5 Core\nExport-Ready Commodities\nAGRI · HERITAGE\n03"
+      "text": "TENTANG KAMI\nSpesialis Ekspor Sumber Daya Alam Indonesia\n\nAGRI berperan sebagai eksportir B2B, manufaktur, dan agregator komoditas tepercaya di Indonesia. Kami menghubungkan importir global di industri parfum, shisha/BBQ, kemasan pangan, dan arsitektur langsung ke sumber terverifikasi.\n\n100%\nPURE\n1,500+\nPetani & Pengrajin Mitra\n5 Utama\nKomoditas Siap Ekspor\nAGRI · PROFIL\n03"
     },
     {
       "src": "/pages/ID/04.webp",
       "alt": "AGRI Issue 01, ID page 4",
-      "text": "WHY CHOOSE US\nOur Export Capacity in Numbers\n\nDirect sourcing, strict laboratory QC, and global container readiness.\n\n100%\nBatch Lab-Tested with COA & MSDS\nTransparent proximate & GC-MS verification before shipment.\n24h\nExport RFQ SLA\n20ft / 40ft\nFCL & LCL Readiness\n\nLoading from Tanjung Emas, Tanjung Perak & Tanjung Priok.\n\n5 Core\nIndonesian Origins\n\nSulawesi, Sumatera & Java direct-harvested supply chains.\n\nAGRI · CAPACITY\n04"
+      "text": "KEUNGGULAN KAMI\nKapasitas Ekspor dalam Angka\n\nPengadaan langsung, QC laboratorium ketat, dan kesiapan kontainer global.\n\n100%\nUji Lab Per Batch dengan COA & MSDS\nVerifikasi proksimat & GC-MS transparan sebelum pengiriman.\n24h\nRespon RFQ Ekspor\n20ft / 40ft\nKesiapan FCL & LCL\n\nPemuatan dari Tanjung Emas, Tanjung Perak & Tanjung Priok.\n\n5 Utama\nAsal Indonesia\n\nRantai pasok panen langsung dari Sulawesi, Sumatera & Jawa.\n\nAGRI · KAPASITAS\n04"
     },
     {
       "src": "/pages/ID/05.webp",
       "alt": "AGRI Issue 01, ID page 5",
-      "text": "QUALITY & LEGALITY\nEXPORT STANDARD\n30%–34%+ PA\nGC-MS VERIFIED\nPatchouli Alcohol & 78%–88%+ Eugenol Purity\n\nSteam-distilled in stainless steel units for iron-free clarity.\n\nSVLK\nFLEGT / V-LEGAL\n100% Legal Indonesian Timber Compliance\n\nFull chain-of-custody traceability for Teak, Mahogany & tropical hardwoods.\n\nDIRECT PARTNERSHIPS\nEmbracing 1,500+ Farmers & Artisans\n\nConsistent harvest quality and fair-origin sourcing.\n\nCommodities →\nAGRI · QUALITY\n05"
+      "text": "KUALITAS & LEGALITAS\nSTANDAR EKSPOR\n30%–34%+ PA\nGC-MS VERIFIED\nKadar Patchouli Alcohol 30%–34%+ & Eugenol 78%–88%+\n\nPenyulingan uap stainless steel untuk hasil bebas logam besi.\n\nSVLK\nFLEGT / V-LEGAL\n100% Kepatuhan Legalitas Kayu Indonesia\n\nKetertelusuran rantai pasok penuh untuk Jati, Mahoni & kayu tropis.\n\nKEMITRAAN LANGSUNG\nBermitra dengan 1.500+ Petani & Pengrajin\n\nKualitas panen konsisten dan pengadaan adil.\n\nKomoditas →\nAGRI · KUALITAS\n05"
     },
     {
       "src": "/pages/ID/06.webp",
       "alt": "AGRI Issue 01, ID page 6",
-      "text": "OUR COMMODITIES · 01\nCoconut Charcoal Briquettes\n\nHigh-calorific, white-ash briquettes with custom OEM/ODM packaging.\n\nHS 4402.90\n7200+\nSHISHA & BBQ EXPORT\nCOMMODITY 01\nCoconut Charcoal Briquettes\n\nShisha / Hookah & BBQ Grade\n\nPremium smokeless & odorless coconut shell briquettes engineered for international shisha lounges and commercial BBQ.\n\nAsh Content\n< 2.2%\nMoisture\n< 5.0%\nFixed Carbon\n> 80.0%\nCalorific Value\n> 7,200 kcal/kg\nBurning Time\n2.0 – 2.5 hrs\nAsh Color\nWhite / Light Grey\nCustom OEM/ODM: Inner Plastic + Inner Box + Master Carton\nRequest Quote >\nAGRI · BRIQUETTES\n06"
+      "text": "KOMODITAS KAMI · 01\nBriket Arang Tempurung Kelapa\n\nBriket kalori tinggi, abu putih, dengan kemasan OEM/ODM.\n\nHS 4402.90\n7200+\nEKSPOR SHISHA & BBQ\nKOMODITAS 01\nCoconut Charcoal Briquettes\n\nGrade Shisha / Hookah & BBQ\n\nBriket tempurung kelapa tanpa asap & bau untuk pasar shisha internasional dan BBQ komersial.\n\nKadar Abu\n< 2.2%\nKadar Air\n< 5.0%\nKarbon Tetap\n> 80.0%\nNilai Kalori\n> 7,200 kcal/kg\nLama Bakar\n2.0 – 2.5 hrs\nWarna Abu\nWhite / Light Grey\nOEM/ODM Kustom: Plastik Dalam + Inner Box + Master Carton\nMinta Penawaran >\nAGRI · BRIKET KELAPA\n06"
     },
     {
       "src": "/pages/ID/07.webp",
       "alt": "AGRI Issue 01, ID page 7",
-      "text": "OUR COMMODITIES · 02\nPure Steam-Distilled Patchouli Oil\n\nSourced from Sulawesi, Sumatera & Java for global perfumery.\n\nHS 3301.29\nPATCHOULI\n34% PA\nIRON-FREE DISTILLED\nCOMMODITY 02\nPatchouli Oil\n\n100% Pure Steam-Distilled Pogostemon cablin\n\nBase fixative for global fine perfumery, cosmetics, and aromatherapy. Distilled in stainless steel for iron-free clarity.\n\nPatchouli Alcohol\n30% – 34%+\nDistillation\n100% Steam / SS\nAppearance\nClear Golden–Dark Brown\nHeavy Metals\nIron-Free\nRefractive Index\n1.507 – 1.515\nSpecific Gravity\n0.950 – 0.975\nHDPE / Galvanized Steel Drum (25, 50, 200 kg) · Aluminum Sample\nRequest Quote >\nAGRI · PATCHOULI OIL\n07"
+      "text": "KOMODITAS KAMI · 02\nMinyak Nilam Murni Suling Uap\n\nBerasal dari Sulawesi, Sumatera & Jawa untuk parfum global.\n\nHS 3301.29\nPATCHOULI\n34% PA\nBEBAS LOGAM BESI\nKOMODITAS 02\nPatchouli Oil (Minyak Nilam)\n\n100% Murni Suling Uap Pogostemon cablin\n\nFiksatif dasar parfum mewah, kosmetik, dan aromaterapi. Disuling dengan stainless steel bebas besi.\n\nPatchouli Alcohol\n30% – 34%+\nPenyulingan\n100% Steam / SS\nTampilan\nClear Golden–Dark Brown\nLogam Berat\nIron-Free\nIndeks Bias\n1.507 – 1.515\nBerat Jenis\n0.950 – 0.975\nDrum HDPE / Baja Galvanis (25, 50, 200 kg) · Botol Sampel\nMinta Penawaran >\nAGRI · MINYAK NILAM\n07"
     },
     {
       "src": "/pages/ID/08.webp",
       "alt": "AGRI Issue 01, ID page 8",
-      "text": "COMMODITIES · 03 & 04\nHS 3301.29\nCLOVE\n88% EUG\nEUGENOL 78%–88%+\nCOMMODITY 03\nClove Oil\n\nSyzygium aromaticum · Bud, Stem & Leaf\n\nTotal Eugenol\n78% – 88%+\nFractions\nBud / Stem / Leaf\nEthanol Solubility\n1:2 in 70% EtOH\nSpecific Gravity\n1.038 – 1.060\n25 kg / 200 kg Export Standard Drum\nRequest Quote >\nHS 1404.90\nECO-PACKAGING GRADE\nCOMMODITY 04\nDried Teak Leaves\n\nTectona grandis · Whole Leaf Processed\n\nGrade A Size\n> 35 cm Whole\nGrade B Size\n25 – 35 cm Whole\nMoisture Content\n< 10.0%\nDrying Process\nSun / Oven-Dried\nPressed Bales or Moisture-Barrier Corrugated Master Box\nRequest Quote >\nAGRI · CLOVE & TEAK LEAVES\n08"
+      "text": "KOMODITAS · 03 & 04\nHS 3301.29\nCLOVE\n88% EUG\nEUGENOL 78%–88%+\nKOMODITAS 03\nClove Oil (Minyak Cengkeh)\n\nSyzygium aromaticum · Bunga, Gagang & Daun\n\nTotal Eugenol\n78% – 88%+\nFraksi\nBud / Stem / Leaf\nKelarutan Etanol\n1:2 in 70% EtOH\nBerat Jenis\n1.038 – 1.060\nDrum Standar Ekspor 25 kg / 200 kg\nMinta Penawaran >\nHS 1404.90\nGRADE KEMASAN ALAMI\nKOMODITAS 04\nDaun Jati Kering\n\nTectona grandis · Daun Utuh Olahan\n\nUkuran Grade A\n> 35 cm Whole\nUkuran Grade B\n25 – 35 cm Whole\nKadar Air\n< 10.0%\nPengeringan\nSun / Oven-Dried\nBal Pres atau Master Box Tahan Lembap\nMinta Penawaran >\nAGRI · CENGKEH & DAUN JATI\n08"
     },
     {
       "src": "/pages/ID/09.webp",
       "alt": "AGRI Issue 01, ID page 9",
-      "text": "OUR COMMODITIES · 05\nSVLK Timber & Wood Products\n\nKiln-dried Teak, Mahogany & legal tropical hardwoods.\n\nHS 4407.29\nSVLK\nSVLK LEGAL CERTIFIED\nCOMMODITY 05\nTimber & Wood Products\n\nTeak, Mahogany & Legal Tropical Hardwoods\n\nPrecision kiln-dried Indonesian hardwoods for architectural millwork, outdoor decking, and fine furniture manufacturing.\n\nKiln Dried (KD)\n10% – 12% MC\nQuality Grades\nGrade A / B / C\nLegality\nSVLK Verified\nDimensions\nStandard & Custom\nBundled & Strapped Export Pallets / Containerized\nRequest Quote >\nAGRI · TIMBER & WOOD\n09"
+      "text": "KOMODITAS KAMI · 05\nProduk Kayu & Timber SVLK\n\nKayu Jati, Mahoni & kayu keras tropis legal oven-dry.\n\nHS 4407.29\nSVLK\nBERSERTIFIKAT SVLK\nKOMODITAS 05\nProduk Kayu & Timber\n\nJati, Mahoni & Kayu Keras Tropis Legal\n\nKayu keras Indonesia kering oven (KD) untuk arsitektur, decking luar ruang, dan furnitur.\n\nKiln Dried (KD)\n10% – 12% MC\nKlasifikasi Mutu\nGrade A / B / C\nLegalitas\nSVLK Verified\nDimensi\nStandard & Custom\nPalet Ekspor Terikat / Kontainerisasi\nMinta Penawaran >\nAGRI · KAYU & TIMBER\n09"
     },
     {
       "src": "/pages/ID/10.webp",
       "alt": "AGRI Issue 01, ID page 10",
-      "text": "COMPLIANCE HUB\nExport Legality & Documentation\n\nClick any document badge below to inspect export compliance details.\n\nCOA\nCertificate of Analysis\nMSDS\nMaterial Safety Data Sheet\nSVLK\nTimber Legality Verification\nPHYTO\nPhytosanitary Certificate\nCOO\nCertificate of Origin\nB/L\nBill of Lading & Packing List\nCertificate of Analysis (COA)\nVERIFIED\n\nBatch-specific GC-MS & proximate lab report verifying purity, moisture, ash, and active compounds.\n\nPorts of Loading\nIDSRG · IDSUB · IDTPP\nAGRI · COMPLIANCE\n10"
+      "text": "PUSAT KEPATUHAN\nLegalitas & Dokumen Ekspor\n\nKlik lencana dokumen di bawah untuk memeriksa detail kepatuhan.\n\nCOA\nCertificate of Analysis\nMSDS\nMaterial Safety Data Sheet\nSVLK\nVerifikasi Legalitas Kayu\nPHYTO\nSertifikat Fitosanitari\nCOO\nSurat Keterangan Asal (COO)\nB/L\nBill of Lading & Packing List\nCertificate of Analysis (COA)\nTERVERIFIKASI\n\nLaporan uji lab GC-MS & proksimat per batch untuk kemurnian, kadar air, abu, dan senyawa aktif.\n\nPelabuhan Muat\nIDSRG · IDSUB · IDTPP\nAGRI · KEPATUHAN\n10"
     },
     {
       "src": "/pages/ID/11.webp",
       "alt": "AGRI Issue 01, ID page 11",
-      "text": "LOGISTICS TOOL\nContainer Load Estimator\n\nCalculate 20ft FCL vs 40ft HQ volume & tonnage before requesting a quote.\n\nSELECT COMMODITY & PACKAGING\nCoconut Charcoal Briquettes (10 kg Master Box)\nPatchouli / Clove Oil (200 kg Steel Drum)\nDried Teak Leaves (25 kg Pressed Bales)\nSVLK Kiln-Dried Teak Sawn Timber (m³)\nCONTAINER SIZE\n20ft FCL\n40ft HQ\nEstimated Load\n1,850\nMaster Boxes\nNet Tonnage\n18.5 MT\nPOL: Tanjung Perak / Tanjung Priok\nRequest Quote for This Load →\nAGRI · LOGISTICS\n11"
+      "text": "ALAT LOGISTIK\nEstimator Muatan Kontainer\n\nHitung estimasi volume & tonase 20ft FCL vs 40ft HQ sebelum meminta penawaran.\n\nPILIH KOMODITAS & KEMASAN\nBriket Arang Kelapa (Master Box 10 kg)\nMinyak Nilam / Cengkeh (Drum Baja 200 kg)\nDaun Jati Kering (Bal Pres 25 kg)\nKayu Jati Gergajian KD SVLK (m³)\nUKURAN KONTAINER\n20ft FCL\n40ft HQ\nEstimasi Muatan\n1,850\nMaster Box\nTonase Bersih\n18.5 MT\nPOL: Tanjung Perak / Tanjung Priok\nMinta Penawaran Muatan Ini →\nAGRI · LOGISTIK\n11"
     },
     {
       "src": "/pages/ID/12.webp",
       "alt": "AGRI Issue 01, ID page 12",
-      "text": "AGRI\nEND OF ISSUE 01\nGLOBAL B2B EXPORT DESK\nReady to Source Indonesian Natural Resources?\n\nRequest a tailored FOB/CIF quotation or order a lab-tested sample of our Coconut Charcoal Briquettes, Patchouli Oil, Clove Oil, Dried Teak Leaves, or SVLK Timber.\n\nMinta Penawaran →\nBack to Cover\nexport@agri-indonesia.com\n© 2026 AGRI · All Rights Reserved"
+      "text": "AGRI\nAKHIR EDISI 01\nMEJA EKSPOR B2B GLOBAL\nSiap Bermitra untuk Sumber Daya Alam Indonesia?\n\nMinta penawaran FOB/CIF atau pesan sampel teruji lab untuk Briket Kelapa, Minyak Nilam, Minyak Cengkeh, Daun Jati Kering, atau Kayu SVLK.\n\nMinta Penawaran →\nKembali ke Sampul\nexport@agri-indonesia.com\n© 2026 AGRI · Hak Cipta Dilindungi"
     }
   ],
   "ZH": [
     {
       "src": "/pages/ZH/01.webp",
       "alt": "AGRI Issue 01, ZH page 1",
-      "text": "ISSUE 01 · 2026\nB2B EXPORT EDITION\nAGRI\n\n高品质印尼天然资源\n\n✦\nExport-Grade Purity\nCOA-verified commodities from certified Indonesian sources.\n\n为全球市场精制印度尼西亚天然资源\n\n翻开第 01 期 →"
+      "text": "第 01 期 · 2026\nB2B 出口专刊\nAGRI\n\n高品质印尼天然资源\n\n✦\n出口级高纯度\n源自印尼认证产区，每批次均附带 COA 检测报告。\n\n为全球市场精制印度尼西亚天然资源\n\n翻开第 01 期 →"
     },
     {
       "src": "/pages/ZH/02.webp",
       "alt": "AGRI Issue 01, ZH page 2",
-      "text": "CONTENTS & INDEX\nEN · ID · CN\nInside Issue 01\n\nClick any section below to flip directly to the specification sheet, capacity metrics, or interactive container calculator.\n\n01\nAbout\np. 02–03 →\n02\nNumbers\np. 04–05 →\n03\nBriquettes & Patchouli\np. 06–07 →\n04\nClove, Teak & Timber\np. 08–09 →\n05\nCompliance & Calc\np. 10–11 →\n06\nBack Cover\np. 12 →\nDIRECT B2B PROCUREMENT\n\nNeed a custom OEM quotation or laboratory sample? Open our export desk anytime.\n\n申请报价 →\nAGRI · INDEX\n02"
+      "text": "目录与索引\nEN · ID · CN\n本期导览 · 第 01 期\n\n点击下方任意章节，即可直接翻阅产品技术规格、出口产能数据或集装箱装载计算器。\n\n01\n关于我们\np. 02–03 →\n02\n出口产能数据\np. 04–05 →\n03\n椰壳炭与广藿香油\np. 06–07 →\n04\n丁香油、柚木叶与木材\np. 08–09 →\n05\n合规文件与装箱估算\np. 10–11 →\n06\n封底联系\np. 12 →\nB2B 直采服务\n\n需要定制 OEM 包装报价或实验室样品？随时联系我们的国际出口团队。\n\n申请报价 →\nAGRI · 目录\n02"
     },
     {
       "src": "/pages/ZH/03.webp",
       "alt": "AGRI Issue 01, ZH page 3",
-      "text": "ABOUT US\nIndonesian Natural Resources & Export Specialist\n\nAGRI operates as a B2B exporter, manufacturer, and trusted commodity aggregator across Indonesia. We connect global importers in perfumery, shisha/BBQ, food packaging, and architecture directly with verified Indonesian origins.\n\n100%\nPURE\n1,500+\nPartner Farmers & Artisans\n5 Core\nExport-Ready Commodities\nAGRI · HERITAGE\n03"
+      "text": "关于我们\n印度尼西亚天然资源与出口专家\n\nAGRI 是立足印尼的 B2B 出口商、生产商与大宗商品整合商。我们将全球香精香料、水烟/烧烤炭、环保食品包装及建筑家具采购商直接连接至经过验证的印尼原产地。\n\n100%\nPURE\n1,500+\n合作农户与工匠\n5 大核心\n出口级优势商品\nAGRI · 品牌传承\n03"
     },
     {
       "src": "/pages/ZH/04.webp",
       "alt": "AGRI Issue 01, ZH page 4",
-      "text": "WHY CHOOSE US\nOur Export Capacity in Numbers\n\nDirect sourcing, strict laboratory QC, and global container readiness.\n\n100%\nBatch Lab-Tested with COA & MSDS\nTransparent proximate & GC-MS verification before shipment.\n24h\nExport RFQ SLA\n20ft / 40ft\nFCL & LCL Readiness\n\nLoading from Tanjung Emas, Tanjung Perak & Tanjung Priok.\n\n5 Core\nIndonesian Origins\n\nSulawesi, Sumatera & Java direct-harvested supply chains.\n\nAGRI · CAPACITY\n04"
+      "text": "核心优势\n出口产能与数据实力\n\n产地直采、严苛实验室质检以及全球集装箱快速发运能力。\n\n100%\n每批次实验室检测 · 配齐 COA 与 MSDS\n装船前提供透明的理化指标与 GC-MS 气相色谱质谱验证。\n24h\n出口询盘响应\n20ft / 40ft\n整柜与拼箱发运\n\n支持三宝垄、泗水及雅加达丹戎不碌港装船。\n\n5 大产区\n印尼核心原产地\n\n苏拉威西、苏门答腊与爪哇直采供应链。\n\nAGRI · 产能实力\n04"
     },
     {
       "src": "/pages/ZH/05.webp",
       "alt": "AGRI Issue 01, ZH page 5",
-      "text": "QUALITY & LEGALITY\nEXPORT STANDARD\n30%–34%+ PA\nGC-MS VERIFIED\nPatchouli Alcohol & 78%–88%+ Eugenol Purity\n\nSteam-distilled in stainless steel units for iron-free clarity.\n\nSVLK\nFLEGT / V-LEGAL\n100% Legal Indonesian Timber Compliance\n\nFull chain-of-custody traceability for Teak, Mahogany & tropical hardwoods.\n\nDIRECT PARTNERSHIPS\nEmbracing 1,500+ Farmers & Artisans\n\nConsistent harvest quality and fair-origin sourcing.\n\nCommodities →\nAGRI · QUALITY\n05"
+      "text": "品质与合法性\n国际出口标准\n30%–34%+ PA\nGC-MS VERIFIED\n广藿香醇 30%–34%+ 与丁香酚 78%–88%+ 纯度\n\n采用不锈钢设备蒸汽蒸馏，确保无铁离子残留、色泽清澈。\n\nSVLK\nFLEGT / V-LEGAL\n100% 符合印尼 SVLK 木材合法性认证\n\n柚木、桃花心木及热带硬木全程可追溯，符合 FLEGT/V-Legal 标准。\n\n产地直连合作\n携手 1,500+ 印尼农户与手工艺人\n\n保障稳定采收品质与可持续公平采购。\n\n查看商品 →\nAGRI · 品质合规\n05"
     },
     {
       "src": "/pages/ZH/06.webp",
       "alt": "AGRI Issue 01, ZH page 6",
-      "text": "OUR COMMODITIES · 01\nCoconut Charcoal Briquettes\n\nHigh-calorific, white-ash briquettes with custom OEM/ODM packaging.\n\nHS 4402.90\n7200+\nSHISHA & BBQ EXPORT\nCOMMODITY 01\nCoconut Charcoal Briquettes\n\nShisha / Hookah & BBQ Grade\n\nPremium smokeless & odorless coconut shell briquettes engineered for international shisha lounges and commercial BBQ.\n\nAsh Content\n< 2.2%\nMoisture\n< 5.0%\nFixed Carbon\n> 80.0%\nCalorific Value\n> 7,200 kcal/kg\nBurning Time\n2.0 – 2.5 hrs\nAsh Color\nWhite / Light Grey\nCustom OEM/ODM: Inner Plastic + Inner Box + Master Carton\nRequest Quote >\nAGRI · BRIQUETTES\n06"
+      "text": "核心商品 · 01\n椰壳机制炭（水烟 / 烧烤炭）\n\n高热值、白灰、无烟无味，支持定制 OEM/ODM 包装。\n\nHS 4402.90\n7200+\n水烟 & 烧烤出口级\n出口商品 01\n椰壳活性炭块（水烟 / 烧烤炭）\n\n水烟专供级 & 商业烧烤级\n\n无烟无异味高品质椰壳炭，专为国际水烟馆及高端商业烧烤打造，燃烧持久、灰分极低。\n\n灰分含量\n< 2.2%\n水分含量\n< 5.0%\n固定碳\n> 80.0%\n发热量\n> 7,200 kcal/kg\n燃烧时间\n2.0 – 2.5 hrs\n灰烬颜色\nWhite / Light Grey\n支持 OEM/ODM 定制：内袋 + 彩盒 + 外贸瓦楞纸箱\n申请报价 >\nAGRI · 椰壳炭\n06"
     },
     {
       "src": "/pages/ZH/07.webp",
       "alt": "AGRI Issue 01, ZH page 7",
-      "text": "OUR COMMODITIES · 02\nPure Steam-Distilled Patchouli Oil\n\nSourced from Sulawesi, Sumatera & Java for global perfumery.\n\nHS 3301.29\nPATCHOULI\n34% PA\nIRON-FREE DISTILLED\nCOMMODITY 02\nPatchouli Oil\n\n100% Pure Steam-Distilled Pogostemon cablin\n\nBase fixative for global fine perfumery, cosmetics, and aromatherapy. Distilled in stainless steel for iron-free clarity.\n\nPatchouli Alcohol\n30% – 34%+\nDistillation\n100% Steam / SS\nAppearance\nClear Golden–Dark Brown\nHeavy Metals\nIron-Free\nRefractive Index\n1.507 – 1.515\nSpecific Gravity\n0.950 – 0.975\nHDPE / Galvanized Steel Drum (25, 50, 200 kg) · Aluminum Sample\nRequest Quote >\nAGRI · PATCHOULI OIL\n07"
+      "text": "核心商品 · 02\n纯天然蒸汽蒸馏广藿香油\n\n严选苏拉威西、苏门答腊与爪哇原料，专供全球高端日化香精。\n\nHS 3301.29\nPATCHOULI\n34% PA\n无铁蒸馏工艺\n出口商品 02\n广藿香精油\n\n100% 纯正蒸汽蒸馏 Pogostemon cablin\n\n全球高端香水、化妆品与芳疗的核心定香剂。全不锈钢设备蒸馏，无铁离子污染。\n\n广藿香醇 (PA)\n30% – 34%+\n蒸馏方式\n100% Steam / SS\n外观色泽\nClear Golden–Dark Brown\n重金属\nIron-Free\n折光率\n1.507 – 1.515\n相对密度\n0.950 – 0.975\nHDPE / 镀锌铁桶 (25, 50, 200 kg) · 铝瓶样品装\n申请报价 >\nAGRI · 广藿香油\n07"
     },
     {
       "src": "/pages/ZH/08.webp",
       "alt": "AGRI Issue 01, ZH page 8",
-      "text": "COMMODITIES · 03 & 04\nHS 3301.29\nCLOVE\n88% EUG\nEUGENOL 78%–88%+\nCOMMODITY 03\nClove Oil\n\nSyzygium aromaticum · Bud, Stem & Leaf\n\nTotal Eugenol\n78% – 88%+\nFractions\nBud / Stem / Leaf\nEthanol Solubility\n1:2 in 70% EtOH\nSpecific Gravity\n1.038 – 1.060\n25 kg / 200 kg Export Standard Drum\nRequest Quote >\nHS 1404.90\nECO-PACKAGING GRADE\nCOMMODITY 04\nDried Teak Leaves\n\nTectona grandis · Whole Leaf Processed\n\nGrade A Size\n> 35 cm Whole\nGrade B Size\n25 – 35 cm Whole\nMoisture Content\n< 10.0%\nDrying Process\nSun / Oven-Dried\nPressed Bales or Moisture-Barrier Corrugated Master Box\nRequest Quote >\nAGRI · CLOVE & TEAK LEAVES\n08"
+      "text": "核心商品 · 03 & 04\nHS 3301.29\nCLOVE\n88% EUG\n丁香酚 78%–88%+\n出口商品 03\n丁香精油\n\nSyzygium aromaticum · 蕾油 / 梗油 / 叶油\n\n总丁香酚\n78% – 88%+\n馏分规格\nBud / Stem / Leaf\n乙醇溶解度\n1:2 in 70% EtOH\n相对密度\n1.038 – 1.060\n25 kg / 200 kg 国际出口标准铁桶\n申请报价 >\nHS 1404.90\n环保包装级\n出口商品 04\n干制柚木叶\n\nTectona grandis · 完整叶片加工\n\nA 级尺寸\n> 35 cm Whole\nB 级尺寸\n25 – 35 cm Whole\n水分含量\n< 10.0%\n干燥工艺\nSun / Oven-Dried\n压缩捆包或防潮瓦楞纸箱包装\n申请报价 >\nAGRI · 丁香油与干柚木叶\n08"
     },
     {
       "src": "/pages/ZH/09.webp",
       "alt": "AGRI Issue 01, ZH page 9",
-      "text": "OUR COMMODITIES · 05\nSVLK Timber & Wood Products\n\nKiln-dried Teak, Mahogany & legal tropical hardwoods.\n\nHS 4407.29\nSVLK\nSVLK LEGAL CERTIFIED\nCOMMODITY 05\nTimber & Wood Products\n\nTeak, Mahogany & Legal Tropical Hardwoods\n\nPrecision kiln-dried Indonesian hardwoods for architectural millwork, outdoor decking, and fine furniture manufacturing.\n\nKiln Dried (KD)\n10% – 12% MC\nQuality Grades\nGrade A / B / C\nLegality\nSVLK Verified\nDimensions\nStandard & Custom\nBundled & Strapped Export Pallets / Containerized\nRequest Quote >\nAGRI · TIMBER & WOOD\n09"
+      "text": "核心商品 · 05\nSVLK 认证木材与木制品\n\n窑干柚木、桃花心木及合法热带硬木。\n\nHS 4407.29\nSVLK\nSVLK 合法认证\n出口商品 05\n木材与木制品\n\n柚木、桃花心木及合法热带硬木\n\n精密窑干印尼硬木，适用于建筑木作、户外地板及高端实木家具制造。\n\n窑干含水率 (KD)\n10% – 12% MC\n品质等级\nGrade A / B / C\n合法认证\nSVLK Verified\n规格尺寸\nStandard & Custom\n出口标准捆扎托盘 / 集装箱整柜发运\n申请报价 >\nAGRI · 木材与木制品\n09"
     },
     {
       "src": "/pages/ZH/10.webp",
       "alt": "AGRI Issue 01, ZH page 10",
-      "text": "COMPLIANCE HUB\nExport Legality & Documentation\n\nClick any document badge below to inspect export compliance details.\n\nCOA\nCertificate of Analysis\nMSDS\nMaterial Safety Data Sheet\nSVLK\nTimber Legality Verification\nPHYTO\nPhytosanitary Certificate\nCOO\nCertificate of Origin\nB/L\nBill of Lading & Packing List\nCertificate of Analysis (COA)\nVERIFIED\n\nBatch-specific GC-MS & proximate lab report verifying purity, moisture, ash, and active compounds.\n\nPorts of Loading\nIDSRG · IDSUB · IDTPP\nAGRI · COMPLIANCE\n10"
+      "text": "合规中心\n出口合法性与单证体系\n\n点击下方任意单证卡片，查看对应的出口合规说明。\n\nCOA\n成分分析报告 (COA)\nMSDS\n化学品安全说明书 (MSDS)\nSVLK\n木材合法性认证 (SVLK)\nPHYTO\n植物检疫证书\nCOO\n原产地证书 (COO)\nB/L\n提单与装箱单 (B/L)\n成分分析报告 (COA) (COA)\n已验证\n\n随批出具 GC-MS 及理化检测报告，严格核验纯度、水分、灰分与有效成分。\n\n装运港口\nIDSRG · IDSUB · IDTPP\nAGRI · 合规文件\n10"
     },
     {
       "src": "/pages/ZH/11.webp",
       "alt": "AGRI Issue 01, ZH page 11",
-      "text": "LOGISTICS TOOL\nContainer Load Estimator\n\nCalculate 20ft FCL vs 40ft HQ volume & tonnage before requesting a quote.\n\nSELECT COMMODITY & PACKAGING\nCoconut Charcoal Briquettes (10 kg Master Box)\nPatchouli / Clove Oil (200 kg Steel Drum)\nDried Teak Leaves (25 kg Pressed Bales)\nSVLK Kiln-Dried Teak Sawn Timber (m³)\nCONTAINER SIZE\n20ft FCL\n40ft HQ\nEstimated Load\n1,850\nMaster Boxes\nNet Tonnage\n18.5 MT\nPOL: Tanjung Perak / Tanjung Priok\nRequest Quote for This Load →\nAGRI · LOGISTICS\n11"
+      "text": "物流工具\n集装箱装载量估算器\n\n询价前快速测算 20ft FCL 与 40ft HQ 货柜的装载件数与净重。\n\n选择商品与包装规格\n椰壳水烟炭 (10 kg 纸箱装)\n广藿香油 / 丁香油 (200 kg 铁桶装)\n干制柚木叶 (25 kg 压缩捆)\nSVLK 窑干柚木锯材 (m³)\n集装箱规格\n20ft FCL\n40ft HQ\n预计装载量\n1,850\n纸箱 (Boxes)\n货物净重\n18.5 MT\nPOL: Tanjung Perak / Tanjung Priok\n按此装箱方案申请报价 →\nAGRI · 物流测算\n11"
     },
     {
       "src": "/pages/ZH/12.webp",
       "alt": "AGRI Issue 01, ZH page 12",
-      "text": "AGRI\nEND OF ISSUE 01\nGLOBAL B2B EXPORT DESK\nReady to Source Indonesian Natural Resources?\n\nRequest a tailored FOB/CIF quotation or order a lab-tested sample of our Coconut Charcoal Briquettes, Patchouli Oil, Clove Oil, Dried Teak Leaves, or SVLK Timber.\n\n申请报价 →\nBack to Cover\nexport@agri-indonesia.com\n© 2026 AGRI · All Rights Reserved"
+      "text": "AGRI\n第 01 期 · 完\n全球 B2B 出口服务台\n准备采购印度尼西亚优质天然资源？\n\n立即申请定制 FOB/CIF 报价，或订购经过实验室检测的椰壳炭、广藿香油、丁香油、干柚木叶及 SVLK 木材样品。\n\n申请报价 →\n返回封面\nexport@agri-indonesia.com\n© 2026 AGRI · 保留所有权利"
     }
   ]
 };

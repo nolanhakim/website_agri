@@ -10,7 +10,7 @@ const pad = (n) => String(n).padStart(2, "0");
 
 const browser = await chromium.launch();
 const context = await browser.newContext({
-  viewport: { width: 1200, height: 1560 },
+  viewport: { width: 1440, height: 1080 },
   deviceScaleFactor: 1,
 });
 const page = await context.newPage();

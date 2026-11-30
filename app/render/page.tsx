@@ -25,7 +25,7 @@ function RenderPage() {
       data-page-root
       dir="ltr"
       className="magazine-paper rounded-lg border border-[#DCE3DD]/90 overflow-hidden"
-      style={{ width: 1200, height: 1560 }}
+      style={{ width: 1440, height: 1080 }}
     >
       {content}
     </div>
