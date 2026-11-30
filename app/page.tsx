@@ -82,7 +82,7 @@ export default function HomePage() {
           <LeafThrough
             ref={magazineRef}
             pages={pages}
-            className="w-full h-[66vh] min-h-[400px] max-h-[580px] md:h-[76vh] md:max-h-[700px]"
+            className="w-full h-[64vh] min-h-[380px] max-h-[540px] md:h-[68vh] md:max-h-[620px]"
             layout="auto"
             pageAspect={0.75}
             paper={{
