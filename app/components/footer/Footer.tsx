@@ -2,8 +2,8 @@
 
 import React from "react";
 import Link from "next/link";
-import type { Locale } from "../data/agri-catalog";
-import { AgriLogo } from "./AgriLogo";
+import type { Locale } from "../../data/agri-catalog";
+import { AgriLogo } from "../AgriLogo";
 
 interface FooterProps {
   locale: Locale;
@@ -269,7 +269,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
                     rel="noopener noreferrer"
                     className="text-xs text-[#D7A45E] hover:text-white transition-colors"
                   >
-                    {t.links.whatsapp} ↗
+                    {t.links.whatsapp}
                   </a>
                 </li>
               </ul>
@@ -288,11 +288,10 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
                       <button
                         type="button"
                         onClick={() => onLocaleChange(l.value)}
-                        className={`cursor-pointer transition-colors ${
-                          locale === l.value
+                        className={`cursor-pointer transition-colors ${locale === l.value
                             ? "text-white font-bold"
                             : "text-[#EDF2EE]/60 hover:text-white"
-                        }`}
+                          }`}
                       >
                         {l.label}
                       </button>

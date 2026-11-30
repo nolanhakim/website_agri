@@ -3,8 +3,8 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import type { Locale } from "../data/agri-catalog";
-import { AgriLogo } from "./AgriLogo";
+import type { Locale } from "../../data/agri-catalog";
+import { AgriLogo } from "../AgriLogo";
 
 interface NavbarProps {
   locale: Locale;
