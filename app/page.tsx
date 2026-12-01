@@ -6,14 +6,15 @@ import {
   type LeafThroughHandle,
   type PageChangeDetail,
 } from "leafthrough/react";
-import { LOCALE_COPY, type Locale } from "./data/agri-catalog";
+import { LOCALE_COPY } from "./data/agri-catalog";
 import { LEAFTHROUGH_PAGES } from "./data/leafthrough-pages";
 import { Navbar } from "./components/navbar";
 import { Footer } from "./components/footer";
+import { useLocale } from "./components/LocaleProvider";
 
 export default function HomePage() {
   const [pageDetail, setPageDetail] = useState<PageChangeDetail | null>(null);
-  const [locale, setLocale] = useState<Locale>("EN");
+  const { locale, setLocale } = useLocale();
   const [showHint, setShowHint] = useState(true);
   const [hintReady, setHintReady] = useState(true);
   const magazineRef = useRef<LeafThroughHandle>(null);
@@ -53,7 +54,11 @@ export default function HomePage() {
       dir="ltr"
       className="min-h-screen flex flex-col bg-[#F5F3EE] text-[#3D4740] relative"
     >
-      <Navbar locale={locale} onLocaleChange={setLocale} />
+      <Navbar
+        locale={locale}
+        onLocaleChange={setLocale}
+        onJumpToPage={(page) => magazineRef.current?.goTo(page)}
+      />
 
       {/* First-Viewport Interactive Magazine Studio */}
       <section className="min-h-[calc(100vh-56px)] flex flex-col justify-between">

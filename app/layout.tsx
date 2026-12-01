@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { LocaleProvider } from "./components/LocaleProvider";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-heading",
@@ -21,7 +22,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AGRI — High Quality Indonesian Natural Resources",
+  title: "AGRI",
   description:
     "B2B Exporter, Manufacturer & Aggregator of Indonesian Commodities: Coconut Charcoal Briquettes, Patchouli Oil, Clove Oil, Dried Teak Leaves, and SVLK Timber.",
 };
@@ -33,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-[#F5F3EE] text-[#3D4740] selection:bg-[#7D9985]/25 selection:text-[#1C2921]">
-        {children}
+        <LocaleProvider>{children}</LocaleProvider>
       </body>
     </html>
   );
