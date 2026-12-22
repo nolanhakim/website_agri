@@ -127,48 +127,4 @@ export const CONTACT_COPY: Record<Locale, ContactCopy> = {
       reset: "Kirim Permintaan Lain",
     },
   },
-  ZH: {
-    heroTitle: "联系我们",
-    heroSubtitle:
-      "直接联系 AGRI 全球 B2B 出口服务台，获取 FOB/CIF 报价单、COA/MSDS 报告及实验室检测样品。",
-    deskEyebrow: "全球 B2B 出口服务台",
-    deskTitle: "印度尼西亚大宗商品产地直采",
-    deskDesc:
-      "无论是整柜 (20ft/40ft FCL) 采购还是实验室样品寄送，我们的出口专员均会在 24 小时内响应。",
-    slaBadge: "24 小时出口询盘响应",
-    officeLabel: "总部与国际出口部",
-    officeAddress: "Jl. Jend. Sudirman Kav. 52–53, Jakarta Selatan, Indonesia",
-    portsLabel: "主要装运港口",
-    portsList: [
-      "丹戎不碌港 (IDTPP) — 雅加达",
-      "丹戎佩拉港 (IDSUB) — 东爪哇",
-      "丹戎艾玛斯港 (IDSRG) — 中爪哇",
-    ],
-    directLabel: "直连渠道",
-    whatsappLabel: "通过 WhatsApp Business 联系 →",
-    formEyebrow: "询价单 (RFQ)",
-    formTitle: "提交报价申请或样品请求",
-    bulkToggle: "整柜 / 拼箱批量询价",
-    sampleToggle: "实验室测试样品申请",
-    fields: {
-      name: "姓名 *",
-      company: "公司名称 *",
-      country: "目的国家 *",
-      email: "企业邮箱 *",
-      whatsapp: "WhatsApp / 联系电话 *",
-      commodity: "选择出口商品 *",
-      quantity: "预计采购数量",
-      incoterm: "国际贸易条款",
-      notes: "产品规格 / OEM 包装要求备注",
-      notesPlaceholder:
-        "椰壳炭尺寸、广藿香醇指标、铁桶规格、SVLK 木材尺寸或 OEM 定制包装说明...",
-      submit: "提交出口询盘 →",
-    },
-    submitted: {
-      badge: "询盘已受理 · 24 小时响应",
-      title: "感谢您的商务询盘",
-      desc: "我们的 B2B 出口销售团队已收到您的需求，将尽快为您发送定制报价及 COA/MSDS 文件。",
-      reset: "提交新的询盘",
-    },
-  },
 };

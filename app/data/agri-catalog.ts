@@ -1,4 +1,4 @@
-export type Locale = "EN" | "ID" | "ZH";
+export type Locale = "EN" | "ID";
 
 export interface CommoditySpec {
   label: string;
@@ -233,13 +233,5 @@ export const LOCALE_COPY: Record<
     requestQuote: "Minta Penawaran",
     hintTitle: "Klik atau geser halaman untuk membalik, atau gunakan panah di bawah.",
     hintBody: "Klik komoditas, kalkulator, atau tombol di dalam majalah untuk menjelajah.",
-  },
-  ZH: {
-    tagline: "高品质印尼天然资源",
-    heroHeadline: "为全球市场精制印度尼西亚天然资源",
-    openMagazine: "翻开第 01 期",
-    requestQuote: "申请报价",
-    hintTitle: "点击或拖动页面翻页，或使用下方箭头。",
-    hintBody: "点击杂志内的任意商品、计算器或按钮即可互动。",
   },
 };

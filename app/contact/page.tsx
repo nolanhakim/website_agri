@@ -9,25 +9,25 @@ import { CONTACT_COPY } from "./contact-data";
 
 /*
   Palet (sama dengan halaman About, Business, dan Career)
-  forest  #14261C  latar gelap, judul
-  canopy  #1F3A2A  hijau utama
-  paper   #F5F7F2  latar halaman
-  line    #D9E0D3  garis tipis
-  ink     #1E2A22  teks isi
-  muted   #5F6D63  teks sekunder
-  resin   #B9772B  aksen, versi terang di latar gelap #E2B26B
+  forest  #283213  latar gelap, judul
+  canopy  #3C4A1C  hijau utama
+  paper   #F5F7EB  latar halaman
+  line    #DDE4CB  garis tipis
+  ink     #262F13  teks isi
+  muted   #616B4B  teks sekunder
+  resin   #8AA52A  aksen, versi terang di latar gelap #C4DA63
 */
 
 const FOCUS =
-  "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B9772B]";
+  "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8AA52A]";
 
-const LABEL = "block text-sm font-medium text-[#14261C]";
+const LABEL = "block text-sm font-medium text-[#283213]";
 
 const FIELD =
-  "mt-1.5 w-full rounded-md border border-[#C9D3C5] bg-white px-3 text-base text-[#14261C] placeholder:text-[#8A9890] focus:border-[#1F3A2A] focus:outline-none focus:ring-2 focus:ring-[#B9772B]/40";
+  "mt-1.5 w-full rounded-md border border-[#CFD8B7] bg-white px-3 text-base text-[#283213] placeholder:text-[#8B9279] focus:border-[#3C4A1C] focus:outline-none focus:ring-2 focus:ring-[#8AA52A]/40";
 
 const SEGMENT =
-  "flex items-center justify-center rounded text-sm font-medium text-[#3D4740] transition-colors peer-checked:bg-[#1F3A2A] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-[#B9772B]";
+  "flex items-center justify-center rounded text-sm font-medium text-[#3E4630] transition-colors peer-checked:bg-[#3C4A1C] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-[#8AA52A]";
 
 const QUANTITIES = [
   "Sample (1–5 kg)",
@@ -85,7 +85,7 @@ export default function ContactPage() {
   return (
     <div
       dir="ltr"
-      className="flex min-h-screen flex-col bg-[#F5F7F2] text-[#1E2A22]"
+      className="flex min-h-screen flex-col bg-[#F5F7EB] text-[#262F13]"
     >
       <style>{`
         @keyframes agri-swap { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -95,14 +95,14 @@ export default function ContactPage() {
       <Navbar locale={locale} onLocaleChange={setLocale} />
 
       {/* Hero: kontur lahan */}
-      <section className="relative overflow-hidden bg-[#14261C] text-white">
+      <section className="relative overflow-hidden bg-[#283213] text-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 1440 460"
           preserveAspectRatio="xMaxYMid slice"
           className="pointer-events-none absolute inset-0 h-full w-full"
           fill="none"
-          stroke="#8FB394"
+          stroke="#A5C639"
           strokeOpacity="0.28"
           strokeWidth="1.2"
         >
@@ -122,7 +122,7 @@ export default function ContactPage() {
           <h1 className="max-w-3xl text-4xl font-heading font-bold leading-[1.05] tracking-tight md:text-6xl">
             {t.heroTitle}
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#DCE7DD]">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#E2EACA]">
             {t.heroSubtitle}
           </p>
         </div>
@@ -131,23 +131,23 @@ export default function ContactPage() {
       <section className="flex-1 py-12 md:py-20">
         <div className="mx-auto grid w-full max-w-[1200px] items-start gap-8 px-5 md:px-10 lg:grid-cols-12 lg:gap-12">
           {/* Form: aksi utama halaman ini */}
-          <div className="rounded-lg border border-[#D9E0D3] bg-white p-6 md:p-9 lg:col-span-7">
+          <div className="rounded-lg border border-[#DDE4CB] bg-white p-6 md:p-9 lg:col-span-7">
             {submittedRef ? (
               <div role="status" className="agri-swap py-6">
-                <p className="flex items-center gap-2 text-base font-semibold text-[#1F3A2A]">
+                <p className="flex items-center gap-2 text-base font-semibold text-[#3C4A1C]">
                   <CheckIcon />
                   {t.submitted.badge}
                 </p>
-                <h2 className="mt-4 text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C]">
+                <h2 className="mt-4 text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213]">
                   {t.submitted.title}
                 </h2>
-                <p className="mt-3 max-w-[52ch] text-base leading-relaxed text-[#1E2A22]">
+                <p className="mt-3 max-w-[52ch] text-base leading-relaxed text-[#262F13]">
                   {t.submitted.desc}
                 </p>
 
-                <div className="mt-6 inline-flex items-baseline gap-3 rounded-md border border-[#D9E0D3] bg-[#F5F7F2] px-4 py-3">
-                  <span className="text-sm text-[#5F6D63]">Ref</span>
-                  <span className="text-lg font-semibold tabular-nums text-[#14261C]">
+                <div className="mt-6 inline-flex items-baseline gap-3 rounded-md border border-[#DDE4CB] bg-[#F5F7EB] px-4 py-3">
+                  <span className="text-sm text-[#616B4B]">Ref</span>
+                  <span className="text-lg font-semibold tabular-nums text-[#283213]">
                     {submittedRef}
                   </span>
                 </div>
@@ -156,7 +156,7 @@ export default function ContactPage() {
                   <button
                     type="button"
                     onClick={() => setSubmittedRef(null)}
-                    className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#1F3A2A] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#14261C] ${FOCUS}`}
+                    className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#3C4A1C] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#283213] ${FOCUS}`}
                   >
                     {t.submitted.reset}
                   </button>
@@ -164,7 +164,7 @@ export default function ContactPage() {
               </div>
             ) : (
               <>
-                <h2 className="text-2xl font-heading font-bold tracking-tight text-[#14261C] md:text-3xl">
+                <h2 className="text-2xl font-heading font-bold tracking-tight text-[#283213] md:text-3xl">
                   {t.formTitle}
                 </h2>
 
@@ -173,7 +173,7 @@ export default function ContactPage() {
                   <div
                     role="radiogroup"
                     aria-label={t.formTitle}
-                    className="grid grid-cols-2 gap-1 rounded-md bg-[#E6EDE0] p-1"
+                    className="grid grid-cols-2 gap-1 rounded-md bg-[#EAF0D8] p-1"
                   >
                     {(["Quotation", "Sample"] as const).map((type) => (
                       <label key={type} className="cursor-pointer">
@@ -246,7 +246,7 @@ export default function ContactPage() {
                   </div>
 
                   {/* Detail permintaan */}
-                  <div className="grid gap-4 border-t border-[#D9E0D3] pt-5 sm:grid-cols-2">
+                  <div className="grid gap-4 border-t border-[#DDE4CB] pt-5 sm:grid-cols-2">
                     <label className={`${LABEL} sm:col-span-2`}>
                       {t.fields.commodity}
                       <select
@@ -278,7 +278,7 @@ export default function ContactPage() {
 
                     <fieldset>
                       <legend className={LABEL}>{t.fields.incoterm}</legend>
-                      <div className="mt-1.5 grid grid-cols-4 gap-1 rounded-md bg-[#E6EDE0] p-1">
+                      <div className="mt-1.5 grid grid-cols-4 gap-1 rounded-md bg-[#EAF0D8] p-1">
                         {INCOTERMS.map((term) => (
                           <label key={term} className="cursor-pointer">
                             <input
@@ -308,7 +308,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className={`inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-md bg-[#1F3A2A] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#14261C] sm:w-auto ${FOCUS}`}
+                    className={`inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-md bg-[#3C4A1C] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#283213] sm:w-auto ${FOCUS}`}
                   >
                     {t.fields.submit}
                   </button>
@@ -318,37 +318,37 @@ export default function ContactPage() {
           </div>
 
           {/* Export desk: kontak langsung, tetap terlihat saat form di-scroll */}
-          <aside className="rounded-lg bg-[#14261C] p-7 text-white md:p-9 lg:sticky lg:top-6 lg:col-span-5">
-            <p className="flex items-center gap-2 text-sm font-medium text-[#E2B26B]">
+          <aside className="rounded-lg bg-[#283213] p-7 text-white md:p-9 lg:sticky lg:top-6 lg:col-span-5">
+            <p className="flex items-center gap-2 text-sm font-medium text-[#C4DA63]">
               <span
                 aria-hidden="true"
-                className="h-2 w-2 rounded-full bg-[#E2B26B]"
+                className="h-2 w-2 rounded-full bg-[#C4DA63]"
               />
               {t.slaBadge}
             </p>
             <h2 className="mt-4 text-2xl font-heading font-bold leading-snug md:text-3xl">
               {t.deskTitle}
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-[#DCE7DD]">
+            <p className="mt-3 text-base leading-relaxed text-[#E2EACA]">
               {t.deskDesc}
             </p>
 
             <dl className="mt-8 border-t border-white/15">
               <div className="border-b border-white/10 py-5">
-                <dt className="text-sm font-medium text-[#E2B26B]">
+                <dt className="text-sm font-medium text-[#C4DA63]">
                   {t.officeLabel}
                 </dt>
-                <dd className="mt-1.5 text-base leading-relaxed text-[#EEF4EE]">
+                <dd className="mt-1.5 text-base leading-relaxed text-[#F1F5E5]">
                   {t.officeAddress}
                 </dd>
               </div>
 
               <div className="border-b border-white/10 py-5">
-                <dt className="text-sm font-medium text-[#E2B26B]">
+                <dt className="text-sm font-medium text-[#C4DA63]">
                   {t.portsLabel}
                 </dt>
                 <dd className="mt-1.5">
-                  <ul className="space-y-1 text-base text-[#EEF4EE]">
+                  <ul className="space-y-1 text-base text-[#F1F5E5]">
                     {t.portsList.map((port) => (
                       <li key={port}>{port}</li>
                     ))}
@@ -357,13 +357,13 @@ export default function ContactPage() {
               </div>
 
               <div className="py-5">
-                <dt className="text-sm font-medium text-[#E2B26B]">
+                <dt className="text-sm font-medium text-[#C4DA63]">
                   {t.directLabel}
                 </dt>
                 <dd className="mt-1.5">
                   <a
                     href="mailto:export@agri-indonesia.com"
-                    className={`rounded text-base text-[#EEF4EE] underline underline-offset-4 hover:text-white ${FOCUS}`}
+                    className={`rounded text-base text-[#F1F5E5] underline underline-offset-4 hover:text-white ${FOCUS}`}
                   >
                     export@agri-indonesia.com
                   </a>
@@ -372,7 +372,7 @@ export default function ContactPage() {
                       href="https://wa.me/628110000000?text=Hello%20AGRI%20Export%20Team"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`inline-flex h-11 items-center rounded-md bg-[#E2B26B] px-6 text-sm font-semibold text-[#14261C] transition-colors hover:bg-[#EBC283] ${FOCUS}`}
+                      className={`inline-flex h-11 items-center rounded-md bg-[#C4DA63] px-6 text-sm font-semibold text-[#283213] transition-colors hover:bg-[#D4E783] ${FOCUS}`}
                     >
                       {t.whatsappLabel}
                     </a>

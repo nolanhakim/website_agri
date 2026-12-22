@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --agri-sage: #7D9985;
-  --agri-canopy: #2B3D32;
-  --agri-midnight: #1C2921;
-  --agri-amber: #C48B3F;
-  --agri-mist: #EDF2EE;
-  --agri-alabaster: #F7F9F7;
-  --agri-studio: #F5F3EE;
+  --agri-sage: #A5C639;
+  --agri-canopy: #34401A;
+  --agri-midnight: #222B10;
+  --agri-amber: #8AA52A;
+  --agri-mist: #F0F4E4;
+  --agri-alabaster: #F7F9F0;
+  --agri-studio: #F6F4EB;
   --agri-white: #FFFFFF;
-  --agri-charcoal: #3D4740;
-  --agri-ash: #6D7A71;
-  --agri-border: #DCE3DD;
+  --agri-charcoal: #3E4630;
+  --agri-ash: #6C745A;
+  --agri-border: #DEE5CE;
 }
 
 @theme inline {
@@ -37,16 +37,16 @@ h1, h2, h3, .font-heading {
 
 /* Subtle paper grain & studio desk feel */
 .magazine-paper {
-  background-color: #FCFBF9;
+  background-color: #FCFBF7;
   background-image:
-    radial-gradient(rgba(43, 61, 50, 0.035) 1px, transparent 0),
+    radial-gradient(rgba(52, 64, 26, 0.035) 1px, transparent 0),
     linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(245, 243, 238, 0.3) 100%);
   background-size: 20px 20px, 100% 100%;
 }
 
 /* Organic sage gradient from design.md */
 .sage-canopy-gradient {
-  background: linear-gradient(135deg, #7D9985 0%, #3A5443 55%, #2B3D32 100%);
+  background: linear-gradient(135deg, #A5C639 0%, #4F6020 55%, #34401A 100%);
 }
 
 /* Custom thin scrollbar inside dense spec tables if needed on small screens */
@@ -55,7 +55,7 @@ h1, h2, h3, .font-heading {
   height: 4px;
 }
 .thin-scroll::-webkit-scrollbar-thumb {
-  background: #DCE3DD;
+  background: #DEE5CE;
   border-radius: 9999px;
 }
 

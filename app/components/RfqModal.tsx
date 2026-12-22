@@ -49,52 +49,52 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#1C2921]/60 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#222B10]/60 backdrop-blur-sm p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="rfq-modal-title"
     >
       <div
-        className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto thin-scroll rounded-xl bg-white border border-[#DCE3DD] shadow-[0_24px_70px_rgba(28,41,33,0.3)] p-6 md:p-8"
+        className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto thin-scroll rounded-xl bg-white border border-[#DEE5CE] shadow-[0_24px_70px_rgba(34, 43, 16,0.3)] p-6 md:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close modal"
-          className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-[#6D7A71] hover:bg-[#EDF2EE] hover:text-[#2B3D32] transition-colors"
+          className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-[#6C745A] hover:bg-[#F0F4E4] hover:text-[#34401A] transition-colors"
         >
           ✕
         </button>
 
         {submittedRef ? (
           <div className="py-6 text-center space-y-4">
-            <div className="mx-auto w-12 h-12 rounded-full bg-[#EDF2EE] text-[#2B3D32] flex items-center justify-center text-xl font-bold">
+            <div className="mx-auto w-12 h-12 rounded-full bg-[#F0F4E4] text-[#34401A] flex items-center justify-center text-xl font-bold">
               ✓
             </div>
-            <span className="inline-block px-3 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[11px] font-semibold uppercase tracking-widest">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[11px] font-semibold uppercase tracking-widest">
               RFQ Received · 24h Response SLA
             </span>
             <h3
               id="rfq-modal-title"
-              className="text-2xl font-bold text-[#2B3D32]"
+              className="text-2xl font-bold text-[#34401A]"
             >
               Thank You, {fullName || "Partner"}
             </h3>
-            <p className="text-sm text-[#3D4740] max-w-md mx-auto leading-relaxed">
+            <p className="text-sm text-[#3E4630] max-w-md mx-auto leading-relaxed">
               Your {inquiryType.toLowerCase()} request for{" "}
-              <strong className="text-[#2B3D32]">{selectedCommodity.name}</strong>{" "}
+              <strong className="text-[#34401A]">{selectedCommodity.name}</strong>{" "}
               ({quantity}, {incoterm}) has been logged for our Export Sales team.
             </p>
-            <div className="inline-block px-4 py-2 rounded-lg bg-[#F7F9F7] border border-[#DCE3DD] font-mono-tech text-xs text-[#2B3D32]">
+            <div className="inline-block px-4 py-2 rounded-lg bg-[#F7F9F0] border border-[#DEE5CE] font-mono-tech text-xs text-[#34401A]">
               Reference: {submittedRef}
             </div>
             <div className="pt-2">
               <button
                 type="button"
                 onClick={onClose}
-                className="px-6 py-2.5 rounded-md bg-[#2B3D32] text-white text-sm font-medium hover:bg-[#1C2921] transition-colors"
+                className="px-6 py-2.5 rounded-md bg-[#34401A] text-white text-sm font-medium hover:bg-[#222B10] transition-colors"
               >
                 Return to Magazine
               </button>
@@ -103,23 +103,23 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
         ) : (
           <>
             <div className="mb-5">
-              <span className="inline-block px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+              <span className="inline-block px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
                 B2B Export Desk
               </span>
               <h3
                 id="rfq-modal-title"
-                className="mt-2 text-2xl font-bold text-[#2B3D32] tracking-tight"
+                className="mt-2 text-2xl font-bold text-[#34401A] tracking-tight"
               >
                 Request for Quotation &amp; Sample
               </h3>
-              <p className="text-xs text-[#6D7A71] mt-1">
+              <p className="text-xs text-[#6C745A] mt-1">
                 Direct Indonesian sourcing with COA, MSDS &amp; SVLK documentation.
               </p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-4">
               {/* Inquiry Type Toggle */}
-              <div className="grid grid-cols-2 gap-2 p-1 rounded-lg bg-[#EDF2EE]">
+              <div className="grid grid-cols-2 gap-2 p-1 rounded-lg bg-[#F0F4E4]">
                 {(["Quotation", "Sample"] as const).map((type) => (
                   <button
                     key={type}
@@ -127,8 +127,8 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                     onClick={() => setInquiryType(type)}
                     className={`py-1.5 rounded-md text-xs font-semibold transition-colors ${
                       inquiryType === type
-                        ? "bg-[#2B3D32] text-white shadow-sm"
-                        : "text-[#3D4740] hover:text-[#1C2921]"
+                        ? "bg-[#34401A] text-white shadow-sm"
+                        : "text-[#3E4630] hover:text-[#222B10]"
                     }`}
                   >
                     {type === "Quotation"
@@ -140,7 +140,7 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Full Name *
                   </label>
                   <input
@@ -149,11 +149,11 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="e.g. Tariq Al-Mansoor"
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Company Name *
                   </label>
                   <input
@@ -162,11 +162,11 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                     value={company}
                     onChange={(e) => setCompany(e.target.value)}
                     placeholder="e.g. Al-Noor Trading LLC"
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Destination Country *
                   </label>
                   <input
@@ -175,11 +175,11 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                     value={country}
                     onChange={(e) => setCountry(e.target.value)}
                     placeholder="e.g. UAE, Germany, USA, China"
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Corporate Email *
                   </label>
                   <input
@@ -188,14 +188,14 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="procurement@company.com"
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     WhatsApp / Phone *
                   </label>
                   <input
@@ -204,17 +204,17 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                     value={whatsapp}
                     onChange={(e) => setWhatsapp(e.target.value)}
                     placeholder="+971 50 000 0000"
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Commodity *
                   </label>
                   <select
                     value={commodityId}
                     onChange={(e) => setCommodityId(e.target.value)}
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                   >
                     {COMMODITIES.map((c) => (
                       <option key={c.id} value={c.id}>
@@ -227,13 +227,13 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Estimated Quantity
                   </label>
                   <select
                     value={quantity}
                     onChange={(e) => setQuantity(e.target.value)}
-                    className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] font-mono-tech focus:outline-none focus:border-[#7D9985]"
+                    className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] font-mono-tech focus:outline-none focus:border-[#A5C639]"
                   >
                     <option value="Sample (1–5 kg)">Sample (1–5 kg)</option>
                     <option value="MOQ / LCL">MOQ / LCL</option>
@@ -245,7 +245,7 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                   </select>
                 </div>
                 <div>
-                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                  <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                     Shipping Incoterms
                   </label>
                   <div className="grid grid-cols-4 gap-1.5">
@@ -256,8 +256,8 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                         onClick={() => setIncoterm(term)}
                         className={`py-2 rounded-md border text-xs font-mono-tech font-semibold transition-colors ${
                           incoterm === term
-                            ? "bg-[#7D9985] border-[#7D9985] text-white"
-                            : "bg-[#F7F9F7] border-[#DCE3DD] text-[#3D4740] hover:border-[#7D9985]"
+                            ? "bg-[#A5C639] border-[#A5C639] text-[#283213]"
+                            : "bg-[#F7F9F0] border-[#DEE5CE] text-[#3E4630] hover:border-[#A5C639]"
                         }`}
                       >
                         {term}
@@ -268,7 +268,7 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
               </div>
 
               <div>
-                <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+                <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
                   Specifications / OEM Packaging Notes
                 </label>
                 <textarea
@@ -276,7 +276,7 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Cube size, PA% target, drum size, or custom branding requirements..."
-                  className="w-full px-3 py-2 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-sm text-[#1C2921] focus:outline-none focus:border-[#7D9985]"
+                  className="w-full px-3 py-2 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-sm text-[#222B10] focus:outline-none focus:border-[#A5C639]"
                 />
               </div>
 
@@ -284,13 +284,13 @@ export function RfqModal({ isOpen, onClose, initialData }: RfqModalProps) {
                 <button
                   type="button"
                   onClick={onClose}
-                  className="px-4 py-2 rounded-md border border-[#DCE3DD] text-xs font-medium text-[#3D4740] hover:bg-[#EDF2EE]"
+                  className="px-4 py-2 rounded-md border border-[#DEE5CE] text-xs font-medium text-[#3E4630] hover:bg-[#F0F4E4]"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2.5 rounded-md bg-[#2B3D32] text-white text-xs font-semibold tracking-wide hover:bg-[#1C2921] transition-colors"
+                  className="px-5 py-2.5 rounded-md bg-[#34401A] text-white text-xs font-semibold tracking-wide hover:bg-[#222B10] transition-colors"
                 >
                   Submit Export Inquiry →
                 </button>

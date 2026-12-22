@@ -4,7 +4,7 @@ import React, { createContext, useContext, useSyncExternalStore } from "react";
 import type { Locale } from "../data/agri-catalog";
 
 const STORAGE_KEY = "agri-locale";
-const VALID_LOCALES: Locale[] = ["EN", "ID", "ZH"];
+const VALID_LOCALES: Locale[] = ["EN", "ID"];
 
 interface LocaleContextValue {
   locale: Locale;

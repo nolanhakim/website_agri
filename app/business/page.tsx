@@ -13,20 +13,20 @@ import { BUSINESS_COPY } from "./business-data";
 
 /*
   Palet (sama dengan halaman About)
-  forest  #14261C  latar gelap, judul
-  canopy  #1F3A2A  hijau utama
-  paper   #F5F7F2  latar halaman
-  line    #D9E0D3  garis tipis
-  ink     #1E2A22  teks isi
-  muted   #5F6D63  teks sekunder
-  resin   #B9772B  aksen, versi terang di latar gelap #E2B26B
+  forest  #283213  latar gelap, judul
+  canopy  #3C4A1C  hijau utama
+  paper   #F5F7EB  latar halaman
+  line    #DDE4CB  garis tipis
+  ink     #262F13  teks isi
+  muted   #616B4B  teks sekunder
+  resin   #8AA52A  aksen, versi terang di latar gelap #C4DA63
 */
 
 const FOCUS =
-  "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B9772B]";
+  "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8AA52A]";
 
 const FIELD =
-  "mt-1.5 w-full rounded-md border border-[#C9D3C5] bg-white px-3 text-base text-[#14261C] focus:border-[#1F3A2A] focus:outline-none focus:ring-2 focus:ring-[#B9772B]/40";
+  "mt-1.5 w-full rounded-md border border-[#CFD8B7] bg-white px-3 text-base text-[#283213] focus:border-[#3C4A1C] focus:outline-none focus:ring-2 focus:ring-[#8AA52A]/40";
 
 // Navigasi tab dengan panah, Home, dan End. Mengembalikan fokus ke tab baru.
 function onTabKeys(
@@ -92,7 +92,7 @@ export default function BusinessPage() {
   return (
     <div
       dir="ltr"
-      className="flex min-h-screen flex-col bg-[#F5F7F2] text-[#1E2A22]"
+      className="flex min-h-screen flex-col bg-[#F5F7EB] text-[#262F13]"
     >
       {/* Animasi hanya muncul saat orang berganti produk, dan dimatikan bila diminta */}
       <style>{`
@@ -103,14 +103,14 @@ export default function BusinessPage() {
       <Navbar locale={locale} onLocaleChange={setLocale} />
 
       {/* Hero: kontur lahan + pintasan ke produk */}
-      <section className="relative overflow-hidden bg-[#14261C] text-white">
+      <section className="relative overflow-hidden bg-[#283213] text-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 1440 460"
           preserveAspectRatio="xMaxYMid slice"
           className="pointer-events-none absolute inset-0 h-full w-full"
           fill="none"
-          stroke="#8FB394"
+          stroke="#A5C639"
           strokeOpacity="0.28"
           strokeWidth="1.2"
         >
@@ -130,7 +130,7 @@ export default function BusinessPage() {
           <h1 className="max-w-3xl text-4xl font-heading font-bold leading-[1.05] tracking-tight md:text-6xl">
             {t.heroTitle}
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#DCE7DD]">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#E2EACA]">
             {t.heroSubtitle}
           </p>
 
@@ -147,8 +147,8 @@ export default function BusinessPage() {
                   aria-current={active ? "true" : undefined}
                   onClick={() => handleSubTabClick(idx)}
                   className={`-mt-px cursor-pointer border-t-2 py-4 text-sm transition-colors ${FOCUS} ${active
-                      ? "border-[#E2B26B] font-semibold text-white"
-                      : "border-transparent text-[#DCE7DD] hover:text-white"
+                      ? "border-[#C4DA63] font-semibold text-white"
+                      : "border-transparent text-[#E2EACA] hover:text-white"
                     }`}
                 >
                   {label}
@@ -163,10 +163,10 @@ export default function BusinessPage() {
       <section className="py-16 md:py-24">
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
           <div className="grid gap-4 md:grid-cols-12 md:gap-10">
-            <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:col-span-6 md:text-4xl">
+            <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:col-span-6 md:text-4xl">
               {t.industriesTitle}
             </h2>
-            <p className="text-base leading-relaxed text-[#5F6D63] md:col-span-6 md:self-end">
+            <p className="text-base leading-relaxed text-[#616B4B] md:col-span-6 md:self-end">
               {t.industriesDesc}
             </p>
           </div>
@@ -176,18 +176,18 @@ export default function BusinessPage() {
               <article
                 key={item.title}
                 className={`flex min-h-[190px] flex-col justify-end rounded-lg p-6 md:p-7 ${item.wide
-                    ? "bg-[#14261C] text-white md:col-span-2"
-                    : "border border-[#D9E0D3] bg-white text-[#1E2A22] md:col-span-1"
+                    ? "bg-[#283213] text-white md:col-span-2"
+                    : "border border-[#DDE4CB] bg-white text-[#262F13] md:col-span-1"
                   }`}
               >
                 <h3
-                  className={`font-heading font-bold leading-snug ${item.wide ? "text-2xl" : "text-lg text-[#14261C]"
+                  className={`font-heading font-bold leading-snug ${item.wide ? "text-2xl" : "text-lg text-[#283213]"
                     }`}
                 >
                   {item.title}
                 </h3>
                 <p
-                  className={`mt-2 text-base leading-relaxed ${item.wide ? "max-w-[46ch] text-[#DCE7DD]" : "text-[#5F6D63]"
+                  className={`mt-2 text-base leading-relaxed ${item.wide ? "max-w-[46ch] text-[#E2EACA]" : "text-[#616B4B]"
                     }`}
                 >
                   {item.desc}
@@ -199,10 +199,10 @@ export default function BusinessPage() {
       </section>
 
       {/* Sains: kolase botani + daftar pegangan */}
-      <section className="border-t border-[#D9E0D3] bg-white py-16 md:py-24">
+      <section className="border-t border-[#DDE4CB] bg-white py-16 md:py-24">
         <div className="mx-auto grid w-full max-w-[1200px] items-center gap-10 px-5 md:grid-cols-12 md:gap-14 md:px-10">
           <div className="md:col-span-5">
-            <div className="flex items-center justify-center rounded-lg bg-[#E6EDE0] p-8 md:p-12">
+            <div className="flex items-center justify-center rounded-lg bg-[#EAF0D8] p-8 md:p-12">
               <div className="w-full max-w-[17rem]">
                 <AboutBotanicalCollage />
               </div>
@@ -210,20 +210,20 @@ export default function BusinessPage() {
           </div>
 
           <div className="md:col-span-7">
-            <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:text-4xl">
+            <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:text-4xl">
               {t.scienceTitle}
             </h2>
-            <p className="mt-4 max-w-[62ch] text-base leading-relaxed text-[#1E2A22]">
+            <p className="mt-4 max-w-[62ch] text-base leading-relaxed text-[#262F13]">
               {t.scienceDesc}
             </p>
 
-            <ul className="mt-8 border-t border-[#D9E0D3]">
+            <ul className="mt-8 border-t border-[#DDE4CB]">
               {t.scienceList.map((line) => (
                 <li
                   key={line}
-                  className="flex items-center gap-3 border-b border-[#D9E0D3] py-4 text-base font-medium text-[#14261C]"
+                  className="flex items-center gap-3 border-b border-[#DDE4CB] py-4 text-base font-medium text-[#283213]"
                 >
-                  <CheckIcon className="text-[#B9772B]" />
+                  <CheckIcon className="text-[#8AA52A]" />
                   <span>{line}</span>
                 </li>
               ))}
@@ -238,14 +238,14 @@ export default function BusinessPage() {
         className="scroll-mt-6 py-16 md:py-24"
       >
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
-          <h2 className="max-w-2xl text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:text-4xl">
+          <h2 className="max-w-2xl text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:text-4xl">
             {t.highlightedTitle}
           </h2>
 
           <div
             role="tablist"
             aria-label={t.highlightedTitle}
-            className="mt-10 flex gap-8 overflow-x-auto border-b border-[#D9E0D3]"
+            className="mt-10 flex gap-8 overflow-x-auto border-b border-[#DDE4CB]"
           >
             {t.highlighted.map((item, idx) => {
               const active = item.id === activeProduct.id;
@@ -269,8 +269,8 @@ export default function BusinessPage() {
                     )
                   }
                   className={`-mb-px shrink-0 cursor-pointer whitespace-nowrap border-b-2 pb-3 text-lg font-heading transition-colors ${FOCUS} ${active
-                      ? "border-[#B9772B] font-semibold text-[#14261C]"
-                      : "border-transparent text-[#5F6D63] hover:text-[#14261C]"
+                      ? "border-[#8AA52A] font-semibold text-[#283213]"
+                      : "border-transparent text-[#616B4B] hover:text-[#283213]"
                     }`}
                 >
                   {item.tab}
@@ -288,26 +288,26 @@ export default function BusinessPage() {
           >
             <div className="md:col-span-7">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                <span className="rounded bg-[#E6EDE0] px-2 py-0.5 text-sm font-semibold tabular-nums text-[#1F3A2A]">
+                <span className="rounded bg-[#EAF0D8] px-2 py-0.5 text-sm font-semibold tabular-nums text-[#3C4A1C]">
                   {activeProduct.hsCode}
                 </span>
-                <span className="text-sm text-[#5F6D63]">
+                <span className="text-sm text-[#616B4B]">
                   {activeProduct.packaging}
                 </span>
               </div>
 
-              <h3 className="mt-4 text-2xl font-heading font-bold text-[#14261C] md:text-3xl">
+              <h3 className="mt-4 text-2xl font-heading font-bold text-[#283213] md:text-3xl">
                 {activeProduct.title}
               </h3>
-              <p className="mt-3 max-w-[62ch] text-base leading-relaxed text-[#1E2A22]">
+              <p className="mt-3 max-w-[62ch] text-base leading-relaxed text-[#262F13]">
                 {activeProduct.desc}
               </p>
 
-              <ul className="mt-6 border-t border-[#D9E0D3]">
+              <ul className="mt-6 border-t border-[#DDE4CB]">
                 {activeProduct.specs.map((s) => (
                   <li
                     key={s}
-                    className="border-b border-[#D9E0D3] py-3 text-base tabular-nums text-[#14261C]"
+                    className="border-b border-[#DDE4CB] py-3 text-base tabular-nums text-[#283213]"
                   >
                     {s}
                   </li>
@@ -316,7 +316,7 @@ export default function BusinessPage() {
             </div>
 
             <div className="md:col-span-5">
-              <div className="flex min-h-[320px] flex-col items-center justify-between gap-6 rounded-lg bg-[#14261C] p-8 text-white">
+              <div className="flex min-h-[320px] flex-col items-center justify-between gap-6 rounded-lg bg-[#283213] p-8 text-white">
                 <div className="flex flex-1 items-center justify-center">
                   <div className="scale-125">
                     <CommodityIllustration id={activeProduct.id} />
@@ -325,7 +325,7 @@ export default function BusinessPage() {
                 <a
                   href="#connect-agri"
                   onClick={() => setCommodity(activeProduct.id)}
-                  className={`inline-flex h-11 w-full items-center justify-center rounded-md bg-[#E2B26B] px-5 text-sm font-semibold text-[#14261C] transition-colors hover:bg-[#EBC283] ${FOCUS}`}
+                  className={`inline-flex h-11 w-full items-center justify-center rounded-md bg-[#C4DA63] px-5 text-sm font-semibold text-[#283213] transition-colors hover:bg-[#D4E783] ${FOCUS}`}
                 >
                   {t.form.submit}
                 </a>
@@ -336,33 +336,33 @@ export default function BusinessPage() {
       </section>
 
       {/* Kreasi: grid bergaris, bukan kartu */}
-      <section className="border-t border-[#D9E0D3] bg-white py-16 md:py-24">
+      <section className="border-t border-[#DDE4CB] bg-white py-16 md:py-24">
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2 className="max-w-xl text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:text-4xl">
+            <h2 className="max-w-xl text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:text-4xl">
               {t.creationsTitle}
             </h2>
             <Link
               href="/"
-              className={`rounded text-base font-medium text-[#1F3A2A] underline underline-offset-4 hover:text-[#14261C] ${FOCUS}`}
+              className={`rounded text-base font-medium text-[#3C4A1C] underline underline-offset-4 hover:text-[#283213] ${FOCUS}`}
             >
               {t.viewAllLabel}
             </Link>
           </div>
 
-          <ul className="mt-10 grid grid-cols-2 border-l border-t border-[#D9E0D3] md:grid-cols-4">
+          <ul className="mt-10 grid grid-cols-2 border-l border-t border-[#DDE4CB] md:grid-cols-4">
             {t.creations.map((c) => (
               <li
                 key={c.name}
-                className="flex flex-col items-center border-b border-r border-[#D9E0D3] px-4 py-8 text-center"
+                className="flex flex-col items-center border-b border-r border-[#DDE4CB] px-4 py-8 text-center"
               >
                 <div className="mb-3">
                   <CommodityIllustration id={c.id} />
                 </div>
-                <div className="font-heading font-bold text-[#14261C]">
+                <div className="font-heading font-bold text-[#283213]">
                   {c.name}
                 </div>
-                <div className="mt-1 text-sm text-[#5F6D63]">{c.sub}</div>
+                <div className="mt-1 text-sm text-[#616B4B]">{c.sub}</div>
               </li>
             ))}
           </ul>
@@ -372,7 +372,7 @@ export default function BusinessPage() {
       {/* Hubungi kami: latar gelap, form di atas kartu putih */}
       <section
         id="connect-agri"
-        className="scroll-mt-6 bg-[#14261C] py-16 text-white md:py-24"
+        className="scroll-mt-6 bg-[#283213] py-16 text-white md:py-24"
       >
         <div className="mx-auto grid w-full max-w-[1100px] gap-10 px-5 md:grid-cols-12 md:gap-14 md:px-10">
           <div className="md:col-span-5">
@@ -382,7 +382,7 @@ export default function BusinessPage() {
 
             <ul className="mt-8 border-t border-white/15">
               <li className="border-b border-white/10 py-4">
-                <div className="text-lg font-heading font-semibold text-[#E2B26B]">
+                <div className="text-lg font-heading font-semibold text-[#C4DA63]">
                   24h RFQ SLA
                 </div>
               </li>
@@ -391,22 +391,22 @@ export default function BusinessPage() {
                   100% COA &amp; SVLK Verified
                 </div>
               </li>
-              <li className="border-b border-white/10 py-4 text-base leading-relaxed text-[#DCE7DD]">
+              <li className="border-b border-white/10 py-4 text-base leading-relaxed text-[#E2EACA]">
                 Direct export quotations (FOB / CIF / CFR / EXW) from Tanjung
                 Emas, Tanjung Perak &amp; Tanjung Priok.
               </li>
             </ul>
           </div>
 
-          <div className="rounded-lg bg-white p-6 text-[#1E2A22] md:col-span-7 md:p-8">
+          <div className="rounded-lg bg-white p-6 text-[#262F13] md:col-span-7 md:p-8">
             {sent ? (
               <div role="status" className="flex items-start gap-3">
-                <CheckIcon className="mt-0.5 text-[#1F3A2A]" />
+                <CheckIcon className="mt-0.5 text-[#3C4A1C]" />
                 <div>
-                  <div className="text-lg font-heading font-bold text-[#14261C]">
+                  <div className="text-lg font-heading font-bold text-[#283213]">
                     {t.form.sentTitle}
                   </div>
-                  <p className="mt-1 text-base leading-relaxed text-[#5F6D63]">
+                  <p className="mt-1 text-base leading-relaxed text-[#616B4B]">
                     {t.form.sentDesc}
                   </p>
                 </div>
@@ -419,7 +419,7 @@ export default function BusinessPage() {
                 }}
                 className="space-y-4"
               >
-                <label className="block text-sm font-medium text-[#14261C]">
+                <label className="block text-sm font-medium text-[#283213]">
                   {t.form.name}
                   <input
                     required
@@ -430,7 +430,7 @@ export default function BusinessPage() {
                 </label>
 
                 <div className="grid gap-4 sm:grid-cols-2">
-                  <label className="block text-sm font-medium text-[#14261C]">
+                  <label className="block text-sm font-medium text-[#283213]">
                     {t.form.company}
                     <input
                       required
@@ -439,7 +439,7 @@ export default function BusinessPage() {
                       className={`${FIELD} h-11`}
                     />
                   </label>
-                  <label className="block text-sm font-medium text-[#14261C]">
+                  <label className="block text-sm font-medium text-[#283213]">
                     {t.form.email}
                     <input
                       required
@@ -450,7 +450,7 @@ export default function BusinessPage() {
                   </label>
                 </div>
 
-                <label className="block text-sm font-medium text-[#14261C]">
+                <label className="block text-sm font-medium text-[#283213]">
                   {t.form.commodity}
                   <select
                     value={commodity}
@@ -465,14 +465,14 @@ export default function BusinessPage() {
                   </select>
                 </label>
 
-                <label className="block text-sm font-medium text-[#14261C]">
+                <label className="block text-sm font-medium text-[#283213]">
                   {t.form.message}
                   <textarea rows={4} className={`${FIELD} py-2.5`} />
                 </label>
 
                 <button
                   type="submit"
-                  className={`inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-md bg-[#1F3A2A] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#14261C] sm:w-auto ${FOCUS}`}
+                  className={`inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-md bg-[#3C4A1C] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#283213] sm:w-auto ${FOCUS}`}
                 >
                   {t.form.submit}
                 </button>

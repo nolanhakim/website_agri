@@ -85,7 +85,7 @@ export const CAREER_COPY: Record<Locale, CareerCopy> = {
     rolesTitle: "Open Positions at AGRI",
     roles: [
       {
-        title: "International Export Sales Executive (EN / AR / ZH)",
+        title: "International Export Sales Executive (EN / ID)",
         location: "Jakarta · Export Desk",
         type: "Full-Time",
         dept: "Commercial & RFQ",
@@ -205,7 +205,7 @@ export const CAREER_COPY: Record<Locale, CareerCopy> = {
     rolesTitle: "Posisi Terbuka di AGRI",
     roles: [
       {
-        title: "International Export Sales Executive (EN / AR / ZH)",
+        title: "International Export Sales Executive (EN / ID)",
         location: "Jakarta · Meja Ekspor",
         type: "Penuh Waktu",
         dept: "Komersial & RFQ",
@@ -281,120 +281,4 @@ export const CAREER_COPY: Record<Locale, CareerCopy> = {
     ],
   },
 
-  ZH: {
-    heroTitle: "职业发展",
-    heroSubtitle:
-      "投身富有意义的事业，将印度尼西亚优质天然资源连接至全球 B2B 工业市场。",
-    subTabs: [
-      { id: "life-at-agri", label: "在 AGRI 工作" },
-      { id: "values", label: "核心价值观" },
-      { id: "stories", label: "员工故事" },
-      { id: "open-roles", label: "热招职位" },
-    ],
-    lifeEyebrow: "在 AGRI 工作",
-    lifeTitle: "激发更美好未来的工作场所",
-    lifeParagraphs: [
-      "我们的工作源于清晰的使命。每一批椰壳炭、广藿香油、丁香油、干制柚木叶与 SVLK 木材，都凝聚着对植物纯度与透明贸易的坚守。",
-      "无论是在检测实验室、苏拉威西与爪哇的产地采购中心，还是雅加达的国际出口团队，我们都倡导探索精神、专业担当与共同成长。",
-      "在这里，农艺专家、实验室分析师与国际贸易专员紧密协作，将印尼制造的高品质带向全球。",
-    ],
-    values: [
-      {
-        title: "探索与精进",
-        desc: "持续优化蒸汽蒸馏、理化检测与可持续包装工艺。",
-      },
-      {
-        title: "每批皆守信",
-        desc: "随批提供透明的 COA、MSDS 与 SVLK 合法性认证文件。",
-      },
-      {
-        title: "协同共赢",
-        desc: "与 1,500+ 印尼农户和手工艺人携手共建稳定供应链。",
-      },
-      {
-        title: "使命驱动",
-        desc: "赋能乡村农业社区发展，同时高标准服务全球市场。",
-      },
-    ],
-    bannerBadge: "加入我们",
-    bannerTitle: "与 AGRI 共塑职业未来",
-    bannerDesc:
-      "我们正在打造由科学检测、诚信合规与印尼优秀人才驱动的现代化出口生态。探索您在 AGRI 的成长路径。",
-    bannerLinkLabel: "了解 AGRI 团队文化 →",
-    bannerButtonLabel: "查看热招职位",
-    rolesTitle: "AGRI 热招职位",
-    roles: [
-      {
-        title: "国际出口销售专员 (EN / AR / ZH)",
-        location: "雅加达 · 国际出口部",
-        type: "全职",
-        dept: "商务与询盘",
-      },
-      {
-        title: "GC-MS 与理化实验室分析师",
-        location: "泗水 · 东爪哇",
-        type: "全职",
-        dept: "质量与合规",
-      },
-      {
-        title: "SVLK 木材合法性合规专员",
-        location: "三宝垄 · 中爪哇",
-        type: "全职",
-        dept: "林业与合规",
-      },
-      {
-        title: "区域原产地采购农艺师",
-        location: "帕卢 · 中苏拉威西",
-        type: "全职",
-        dept: "农户合作网络",
-      },
-    ],
-    applyLabel: "通过邮件申请",
-    storiesEyebrow: "员工心声",
-    storiesTitle: "来自团队的真实故事",
-    stories: [
-      {
-        quote: "“……沉稳专注、初心纯粹，在全球贸易中创造持久价值……”",
-        body: "在 AGRI，我直接对接苏拉威西的广藿香蒸馏作坊和欧洲香料客户。看到我们的不锈钢蒸馏精油顺利通过每一项 GC-MS 检测，整个团队都深感自豪。",
-        name: "Nadia Lestari",
-        role: "国际出口与销售负责人",
-        initials: "NL",
-      },
-      {
-        quote: "“……实验室里的严谨，筑就了每一个货柜的信任基石……”",
-        body: "我们签发的每一份 COA 报告都经过严格的水分与灰分测试。确保椰壳炭灰分低于 2.2%，是我们对全球客户的郑重承诺。",
-        name: "Clarissa Tan",
-        role: "质量与实验室总监",
-        initials: "CT",
-      },
-      {
-        quote: "“……赋能 1,500+ 农户是我们供应链的核心力量……”",
-        body: "深入产区意味着帮助合作农户采用更规范的晾晒与分级方式，让优质采收获得应有的国际市场回报。",
-        name: "Reza Mahendra",
-        role: "供应链总监",
-        initials: "RM",
-      },
-    ],
-    milestonesEyebrow: "共庆每一个里程碑",
-    milestonesTitle: "共庆每一个里程碑",
-    milestonesSubtitle:
-      "每一次丰收、实验室认证突破与国际集装箱启航，都是 AGRI 团队与合作农户共同创造的荣耀时刻。",
-    milestones: [
-      {
-        caption: "1,500+ 合作农户与工匠网络",
-        tag: "产地里程碑",
-        desc: "覆盖苏拉威西、苏门答腊与爪哇的直采合作网络。",
-      },
-      {
-        caption: "100% SVLK 与 COA 出口合规",
-        tag: "品质里程碑",
-        desc: "五大核心印尼出口商品全程可追溯、零妥协质检。",
-      },
-      {
-        caption: "全球 FCL 与 HQ 整柜物流运营",
-        tag: "物流里程碑",
-        desc: "依托三宝垄、泗水与雅加达港口高效发运全球。",
-      },
-    ],
-  },
 };

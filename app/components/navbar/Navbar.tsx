@@ -9,12 +9,12 @@ import { MEGA_MENU_DATA, type MenuKey } from "./mega-menu-data";
 
 /*
   Palet (sama dengan semua halaman)
-  forest  #14261C  latar gelap, teks judul
-  canopy  #1F3A2A  hijau utama (tombol, penanda aktif)
-  paper   #F5F7F2  latar header
-  line    #D9E0D3  garis tipis
-  muted   #5F6D63  teks sekunder
-  resin   #B9772B  aksen, versi terang di latar gelap #E2B26B
+  forest  #283213  latar gelap, teks judul
+  canopy  #3C4A1C  hijau utama (tombol, penanda aktif)
+  paper   #F5F7EB  latar header
+  line    #DDE4CB  garis tipis
+  muted   #616B4B  teks sekunder
+  resin   #8AA52A  aksen, versi terang di latar gelap #C4DA63
 */
 
 interface NavbarProps {
@@ -26,7 +26,6 @@ interface NavbarProps {
 const LOCALES = [
   { value: "EN", label: "EN", name: "English" },
   { value: "ID", label: "ID", name: "Bahasa Indonesia" },
-  { value: "ZH", label: "中文", name: "中文" },
 ] as const;
 
 type NavKey = MenuKey | "contact";
@@ -51,21 +50,15 @@ const COPY: Record<string, Record<NavKey, string>> = {
     career: "Karier",
     contact: "Hubungi kami",
   },
-  ZH: {
-    about: "关于我们",
-    business: "我们的业务",
-    career: "职业发展",
-    contact: "联系我们",
-  },
 };
 
 // Cincin fokus di atas latar header (ada offset warna kertas)
 const focusRing =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B9772B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F5F7F2]";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8AA52A] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F5F7EB]";
 
 // Cincin fokus di dalam mega menu (tanpa offset)
 const focusRingInner =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B9772B]";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8AA52A]";
 
 export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
   const pathname = usePathname();
@@ -141,11 +134,11 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
     <div
       role="group"
       aria-label="Language"
-      className="relative grid grid-cols-3 rounded-md bg-[#E6EDE0] p-0.5 text-[13px] font-medium"
+      className="relative grid grid-cols-2 rounded-md bg-[#EAF0D8] p-0.5 text-[13px] font-medium"
     >
       <span
         aria-hidden="true"
-        className="absolute inset-y-0.5 left-0.5 w-[calc((100%-4px)/3)] rounded bg-[#1F3A2A] transition-transform duration-300 ease-out motion-reduce:transition-none"
+        className="absolute inset-y-0.5 left-0.5 w-[calc((100%-4px)/2)] rounded bg-[#3C4A1C] transition-transform duration-300 ease-out motion-reduce:transition-none"
         style={{ transform: `translateX(${localeIndex * 100}%)` }}
       />
       {LOCALES.map(({ value, label, name }) => (
@@ -158,7 +151,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
           lang={value.toLowerCase()}
           className={`relative z-10 h-8 min-w-[42px] cursor-pointer rounded px-2 transition-colors duration-300 ${focusRing} ${locale === value
               ? "text-white"
-              : "text-[#3D4740] hover:text-[#14261C]"
+              : "text-[#3E4630] hover:text-[#283213]"
             }`}
         >
           {label}
@@ -169,7 +162,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
 
   return (
     <header
-      className={`sticky top-0 z-40 w-full border-b bg-[#F5F7F2]/95 backdrop-blur transition-colors duration-300 ${scrolled ? "border-[#D9E0D3]" : "border-transparent"
+      className={`sticky top-0 z-40 w-full border-b bg-[#F5F7EB]/95 backdrop-blur transition-colors duration-300 ${scrolled ? "border-[#DDE4CB]" : "border-transparent"
         }`}
     >
       <div className="mx-auto flex h-16 w-full max-w-[1280px] items-center justify-between gap-6 px-4 md:px-10">
@@ -197,15 +190,15 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
                     aria-expanded={activeMenu === key}
                     aria-controls="mega-menu"
                     className={`group relative inline-flex cursor-pointer items-center rounded-md px-3.5 py-2 text-[15px] transition-colors ${focusRing} ${active
-                        ? "font-semibold text-[#14261C]"
-                        : "text-[#4A5A4F] hover:text-[#14261C]"
+                        ? "font-semibold text-[#283213]"
+                        : "text-[#505A38] hover:text-[#283213]"
                       }`}
                   >
                     {t[key]}
                     {/* Garis amber: tampil saat aktif, tumbuh saat hover */}
                     <span
                       aria-hidden="true"
-                      className={`absolute -bottom-0.5 left-3.5 right-3.5 h-0.5 origin-left bg-[#B9772B] transition-transform duration-300 motion-reduce:transition-none ${active
+                      className={`absolute -bottom-0.5 left-3.5 right-3.5 h-0.5 origin-left bg-[#8AA52A] transition-transform duration-300 motion-reduce:transition-none ${active
                           ? "scale-x-100"
                           : "scale-x-0 group-hover:scale-x-100"
                         }`}
@@ -224,7 +217,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
           <button
             type="button"
             onClick={() => goTo("/contact")}
-            className={`hidden h-10 cursor-pointer items-center rounded-md bg-[#1F3A2A] px-5 text-[15px] font-medium text-white transition-colors hover:bg-[#14261C] lg:inline-flex ${focusRing}`}
+            className={`hidden h-10 cursor-pointer items-center rounded-md bg-[#3C4A1C] px-5 text-[15px] font-medium text-white transition-colors hover:bg-[#283213] lg:inline-flex ${focusRing}`}
           >
             {t.contact}
           </button>
@@ -236,7 +229,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className={`inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-md text-[#14261C] hover:bg-[#E6EDE0] lg:hidden ${focusRing}`}
+            className={`inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-md text-[#283213] hover:bg-[#EAF0D8] lg:hidden ${focusRing}`}
           >
             <svg
               viewBox="0 0 24 24"
@@ -261,23 +254,23 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
       <div
         id="mobile-menu"
         hidden={!open}
-        className="border-t border-[#D9E0D3] bg-[#F5F7F2] lg:hidden"
+        className="border-t border-[#DDE4CB] bg-[#F5F7EB] lg:hidden"
       >
         <nav
           aria-label="Mobile navigation"
           className="mx-auto max-w-[1280px] px-4 py-4 md:px-10"
         >
-          <ul className="border-t border-[#D9E0D3]">
+          <ul className="border-t border-[#DDE4CB]">
             {NAV_ITEMS.map(({ key, href }) => {
               const active = isActive(href);
               return (
-                <li key={key} className="border-b border-[#D9E0D3]">
+                <li key={key} className="border-b border-[#DDE4CB]">
                   <Link
                     href={href}
                     aria-current={active ? "page" : undefined}
                     className={`flex items-center justify-between border-l-2 py-4 pl-4 text-[17px] ${focusRing} ${active
-                        ? "border-l-[#B9772B] font-semibold text-[#14261C]"
-                        : "border-l-transparent text-[#3D4740]"
+                        ? "border-l-[#8AA52A] font-semibold text-[#283213]"
+                        : "border-l-transparent text-[#3E4630]"
                       }`}
                   >
                     {t[key]}
@@ -291,7 +284,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
             <button
               type="button"
               onClick={() => goTo("/contact")}
-              className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#1F3A2A] px-6 text-[15px] font-medium text-white ${focusRing}`}
+              className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#3C4A1C] px-6 text-[15px] font-medium text-white ${focusRing}`}
             >
               {t.contact}
             </button>
@@ -306,23 +299,23 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
           <div
             aria-hidden="true"
             onClick={() => setActiveMenu(null)}
-            className="fixed inset-0 top-16 z-30 hidden bg-[#14261C]/40 lg:block"
+            className="fixed inset-0 top-16 z-30 hidden bg-[#283213]/40 lg:block"
           />
           <div
             id="mega-menu"
             role="region"
             aria-label={megaMenu.title}
-            className="absolute left-0 right-0 top-full z-40 hidden border-b border-[#D9E0D3] bg-white lg:block"
+            className="absolute left-0 right-0 top-full z-40 hidden border-b border-[#DDE4CB] bg-white lg:block"
           >
             <div className="mx-auto flex min-h-[280px] w-full max-w-[1440px]">
               {/* Panel gelap di kiri */}
-              <div className="relative flex w-[32%] min-w-[300px] flex-col justify-center overflow-hidden bg-[#14261C] p-10 text-white">
+              <div className="relative flex w-[32%] min-w-[300px] flex-col justify-center overflow-hidden bg-[#283213] p-10 text-white">
                 <svg
                   aria-hidden="true"
                   viewBox="-320 -320 640 640"
                   className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72"
                   fill="none"
-                  stroke="#8FB394"
+                  stroke="#A5C639"
                   strokeOpacity="0.28"
                   strokeWidth="1.2"
                 >
@@ -340,13 +333,13 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
                   <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight">
                     {megaMenu.title}
                   </h2>
-                  <p className="mt-3 max-w-xs text-base leading-relaxed text-[#DCE7DD]">
+                  <p className="mt-3 max-w-xs text-base leading-relaxed text-[#E2EACA]">
                     {megaMenu.description}
                   </p>
                   <button
                     type="button"
                     onClick={handleMegaCta}
-                    className={`mt-6 inline-flex h-11 cursor-pointer items-center rounded-md bg-[#E2B26B] px-6 text-sm font-semibold text-[#14261C] transition-colors hover:bg-[#EBC283] ${focusRingInner}`}
+                    className={`mt-6 inline-flex h-11 cursor-pointer items-center rounded-md bg-[#C4DA63] px-6 text-sm font-semibold text-[#283213] transition-colors hover:bg-[#D4E783] ${focusRingInner}`}
                   >
                     {megaMenu.ctaLabel}
                   </button>
@@ -359,7 +352,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
                   type="button"
                   onClick={() => setActiveMenu(null)}
                   aria-label="Close menu"
-                  className={`absolute right-8 top-6 flex h-10 w-10 cursor-pointer items-center justify-center rounded-md text-[#5F6D63] transition-colors hover:bg-[#E6EDE0] hover:text-[#14261C] ${focusRingInner}`}
+                  className={`absolute right-8 top-6 flex h-10 w-10 cursor-pointer items-center justify-center rounded-md text-[#616B4B] transition-colors hover:bg-[#EAF0D8] hover:text-[#283213] ${focusRingInner}`}
                 >
                   <svg
                     viewBox="0 0 24 24"
@@ -380,12 +373,12 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
                       <button
                         type="button"
                         onClick={() => navigateToPage(item.page)}
-                        className={`group block w-full cursor-pointer rounded-sm border-t border-[#D9E0D3] py-5 text-left ${focusRingInner}`}
+                        className={`group block w-full cursor-pointer rounded-sm border-t border-[#DDE4CB] py-5 text-left ${focusRingInner}`}
                       >
-                        <span className="block text-lg font-heading font-semibold text-[#14261C]">
+                        <span className="block text-lg font-heading font-semibold text-[#283213]">
                           {item.label}
                         </span>
-                        <span className="mt-1 block text-sm text-[#5F6D63] underline-offset-4 group-hover:text-[#14261C] group-hover:underline">
+                        <span className="mt-1 block text-sm text-[#616B4B] underline-offset-4 group-hover:text-[#283213] group-hover:underline">
                           {megaMenu.learnMore}
                         </span>
                       </button>

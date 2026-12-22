@@ -9,17 +9,17 @@ import { CAREER_COPY } from "./career-data";
 
 /*
   Palet (sama dengan halaman About dan Business)
-  forest  #14261C  latar gelap, judul
-  canopy  #1F3A2A  hijau utama
-  paper   #F5F7F2  latar halaman
-  line    #D9E0D3  garis tipis
-  ink     #1E2A22  teks isi
-  muted   #5F6D63  teks sekunder
-  resin   #B9772B  aksen, versi terang di latar gelap #E2B26B
+  forest  #283213  latar gelap, judul
+  canopy  #3C4A1C  hijau utama
+  paper   #F5F7EB  latar halaman
+  line    #DDE4CB  garis tipis
+  ink     #262F13  teks isi
+  muted   #616B4B  teks sekunder
+  resin   #8AA52A  aksen, versi terang di latar gelap #C4DA63
 */
 
 const FOCUS =
-  "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B9772B]";
+  "focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8AA52A]";
 
 // Navigasi tab dengan panah, Home, dan End. Mengembalikan fokus ke tab baru.
 function onTabKeys(
@@ -68,7 +68,7 @@ export default function CareerPage() {
   return (
     <div
       dir="ltr"
-      className="flex min-h-screen flex-col bg-[#F5F7F2] text-[#1E2A22]"
+      className="flex min-h-screen flex-col bg-[#F5F7EB] text-[#262F13]"
     >
       {/* Animasi hanya muncul saat orang mengganti isi, dan dimatikan bila diminta */}
       <style>{`
@@ -79,14 +79,14 @@ export default function CareerPage() {
       <Navbar locale={locale} onLocaleChange={setLocale} />
 
       {/* Hero: kontur lahan + pintasan ke bagian halaman */}
-      <section className="relative overflow-hidden bg-[#14261C] text-white">
+      <section className="relative overflow-hidden bg-[#283213] text-white">
         <svg
           aria-hidden="true"
           viewBox="0 0 1440 460"
           preserveAspectRatio="xMaxYMid slice"
           className="pointer-events-none absolute inset-0 h-full w-full"
           fill="none"
-          stroke="#8FB394"
+          stroke="#A5C639"
           strokeOpacity="0.28"
           strokeWidth="1.2"
         >
@@ -106,7 +106,7 @@ export default function CareerPage() {
           <h1 className="max-w-3xl text-4xl font-heading font-bold leading-[1.05] tracking-tight md:text-6xl">
             {t.heroTitle}
           </h1>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#DCE7DD]">
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-[#E2EACA]">
             {t.heroSubtitle}
           </p>
 
@@ -123,8 +123,8 @@ export default function CareerPage() {
                   aria-current={active ? "true" : undefined}
                   onClick={() => scrollToSection(tab.id)}
                   className={`-mt-px cursor-pointer border-t-2 py-4 text-sm transition-colors ${FOCUS} ${active
-                      ? "border-[#E2B26B] font-semibold text-white"
-                      : "border-transparent text-[#DCE7DD] hover:text-white"
+                      ? "border-[#C4DA63] font-semibold text-white"
+                      : "border-transparent text-[#E2EACA] hover:text-white"
                     }`}
                 >
                   {tab.label}
@@ -140,12 +140,12 @@ export default function CareerPage() {
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
           <div className="grid items-center gap-10 md:grid-cols-12 md:gap-14">
             <div className="md:col-span-7">
-              <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:text-4xl">
+              <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:text-4xl">
                 {t.lifeTitle}
               </h2>
               <div className="mt-5 max-w-[62ch] space-y-4">
                 {t.lifeParagraphs.map((p, idx) => (
-                  <p key={idx} className="text-base leading-relaxed text-[#1E2A22]">
+                  <p key={idx} className="text-base leading-relaxed text-[#262F13]">
                     {p}
                   </p>
                 ))}
@@ -153,7 +153,7 @@ export default function CareerPage() {
             </div>
 
             <div className="md:col-span-5">
-              <div className="flex items-center justify-center rounded-lg bg-[#E6EDE0] p-8 md:p-12">
+              <div className="flex items-center justify-center rounded-lg bg-[#EAF0D8] p-8 md:p-12">
                 <div className="w-full max-w-[17rem]">
                   <AboutBotanicalCollage />
                 </div>
@@ -166,11 +166,11 @@ export default function CareerPage() {
             className="mt-16 grid scroll-mt-6 gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-4"
           >
             {t.values.map((val) => (
-              <li key={val.title} className="border-t-2 border-[#1F3A2A] pt-5">
-                <h3 className="text-lg font-heading font-bold text-[#14261C]">
+              <li key={val.title} className="border-t-2 border-[#3C4A1C] pt-5">
+                <h3 className="text-lg font-heading font-bold text-[#283213]">
                   {val.title}
                 </h3>
-                <p className="mt-2 text-base leading-relaxed text-[#5F6D63]">
+                <p className="mt-2 text-base leading-relaxed text-[#616B4B]">
                   {val.desc}
                 </p>
               </li>
@@ -182,22 +182,22 @@ export default function CareerPage() {
       {/* Lowongan: banner gelap, daftar peran terbuka di bawahnya */}
       <section
         id="open-roles"
-        className="scroll-mt-6 bg-[#14261C] py-16 text-white md:py-24"
+        className="scroll-mt-6 bg-[#283213] py-16 text-white md:py-24"
       >
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
           <div className="grid gap-12 md:grid-cols-12">
             <div className="md:col-span-7">
-              <p className="flex items-center gap-2 text-sm font-medium text-[#E2B26B]">
+              <p className="flex items-center gap-2 text-sm font-medium text-[#C4DA63]">
                 <span
                   aria-hidden="true"
-                  className="h-2 w-2 rounded-full bg-[#E2B26B]"
+                  className="h-2 w-2 rounded-full bg-[#C4DA63]"
                 />
                 {t.bannerBadge}
               </p>
               <h2 className="mt-4 text-3xl font-heading font-bold leading-tight tracking-tight md:text-5xl">
                 {t.bannerTitle}
               </h2>
-              <p className="mt-5 max-w-[56ch] text-base leading-relaxed text-[#DCE7DD]">
+              <p className="mt-5 max-w-[56ch] text-base leading-relaxed text-[#E2EACA]">
                 {t.bannerDesc}
               </p>
 
@@ -207,14 +207,14 @@ export default function CareerPage() {
                   aria-expanded={showRoles}
                   aria-controls="roles-list"
                   onClick={() => setShowRoles((r) => !r)}
-                  className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#E2B26B] px-6 text-sm font-semibold text-[#14261C] transition-colors hover:bg-[#EBC283] ${FOCUS}`}
+                  className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#C4DA63] px-6 text-sm font-semibold text-[#283213] transition-colors hover:bg-[#D4E783] ${FOCUS}`}
                 >
                   {t.bannerButtonLabel}
                 </button>
                 <button
                   type="button"
                   onClick={() => scrollToSection("life-at-agri")}
-                  className={`cursor-pointer rounded text-sm font-medium text-[#DCE7DD] underline underline-offset-4 hover:text-white ${FOCUS}`}
+                  className={`cursor-pointer rounded text-sm font-medium text-[#E2EACA] underline underline-offset-4 hover:text-white ${FOCUS}`}
                 >
                   {t.bannerLinkLabel}
                 </button>
@@ -222,7 +222,7 @@ export default function CareerPage() {
             </div>
 
             <div className="md:col-span-5">
-              <p className="text-lg font-heading font-semibold text-[#E2B26B]">
+              <p className="text-lg font-heading font-semibold text-[#C4DA63]">
                 1,500+ partners &amp; team
               </p>
               <ul className="mt-3 border-t border-white/15">
@@ -235,7 +235,7 @@ export default function CareerPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm text-[#DCE7DD]">
+              <p className="mt-4 text-sm text-[#E2EACA]">
                 Indonesian Natural Resources Export Operations
               </p>
             </div>
@@ -244,22 +244,22 @@ export default function CareerPage() {
           {showRoles && (
             <div
               id="roles-list"
-              className="agri-swap mt-14 rounded-lg bg-white p-6 text-[#1E2A22] md:p-8"
+              className="agri-swap mt-14 rounded-lg bg-white p-6 text-[#262F13] md:p-8"
             >
-              <h3 className="text-xl font-heading font-bold text-[#14261C]">
+              <h3 className="text-xl font-heading font-bold text-[#283213]">
                 {t.rolesTitle}
               </h3>
-              <ul className="mt-4 border-t border-[#D9E0D3]">
+              <ul className="mt-4 border-t border-[#DDE4CB]">
                 {t.roles.map((role) => (
                   <li
                     key={role.title}
-                    className="flex flex-col justify-between gap-3 border-b border-[#D9E0D3] py-5 sm:flex-row sm:items-center"
+                    className="flex flex-col justify-between gap-3 border-b border-[#DDE4CB] py-5 sm:flex-row sm:items-center"
                   >
                     <div>
-                      <div className="text-lg font-heading font-semibold text-[#14261C]">
+                      <div className="text-lg font-heading font-semibold text-[#283213]">
                         {role.title}
                       </div>
-                      <div className="mt-1 flex flex-wrap gap-x-5 gap-y-0.5 text-sm text-[#5F6D63]">
+                      <div className="mt-1 flex flex-wrap gap-x-5 gap-y-0.5 text-sm text-[#616B4B]">
                         <span>{role.location}</span>
                         <span>{role.dept}</span>
                         <span>{role.type}</span>
@@ -267,7 +267,7 @@ export default function CareerPage() {
                     </div>
                     <a
                       href={`mailto:careers@agri-indonesia.com?subject=${encodeURIComponent(role.title)}`}
-                      className={`inline-flex h-10 items-center justify-center self-start rounded-md bg-[#1F3A2A] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#14261C] sm:self-auto ${FOCUS}`}
+                      className={`inline-flex h-10 items-center justify-center self-start rounded-md bg-[#3C4A1C] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#283213] sm:self-auto ${FOCUS}`}
                     >
                       {t.applyLabel}
                     </a>
@@ -282,7 +282,7 @@ export default function CareerPage() {
       {/* Cerita tim: kutipan besar, daftar orang sebagai pemilih */}
       <section id="stories" className="scroll-mt-6 bg-white py-16 md:py-24">
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
-          <h2 className="max-w-2xl text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:text-4xl">
+          <h2 className="max-w-2xl text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:text-4xl">
             {t.storiesTitle}
           </h2>
 
@@ -294,17 +294,17 @@ export default function CareerPage() {
               aria-labelledby={`story-tab-${storyIdx}`}
               className="agri-swap md:col-span-7"
             >
-              <blockquote className="text-2xl font-heading font-semibold leading-snug text-[#14261C] md:text-3xl">
+              <blockquote className="text-2xl font-heading font-semibold leading-snug text-[#283213] md:text-3xl">
                 {activeStory.quote}
               </blockquote>
-              <p className="mt-6 max-w-[62ch] text-base leading-relaxed text-[#1E2A22]">
+              <p className="mt-6 max-w-[62ch] text-base leading-relaxed text-[#262F13]">
                 {activeStory.body}
               </p>
               <figcaption className="mt-6 text-base">
-                <span className="font-heading font-bold text-[#14261C]">
+                <span className="font-heading font-bold text-[#283213]">
                   {activeStory.name}
                 </span>
-                <span className="text-[#5F6D63]">, {activeStory.role}</span>
+                <span className="text-[#616B4B]">, {activeStory.role}</span>
               </figcaption>
             </figure>
 
@@ -312,7 +312,7 @@ export default function CareerPage() {
               role="tablist"
               aria-label={t.storiesTitle}
               aria-orientation="vertical"
-              className="border-t border-[#D9E0D3] md:col-span-5"
+              className="border-t border-[#DDE4CB] md:col-span-5"
             >
               {t.stories.map((s, idx) => {
                 const active = idx === storyIdx;
@@ -329,14 +329,14 @@ export default function CareerPage() {
                     onKeyDown={(e) =>
                       onTabKeys(e, t.stories.length, storyIdx, setStoryIdx, "story")
                     }
-                    className={`flex w-full cursor-pointer items-center gap-4 border-b border-l-2 border-b-[#D9E0D3] py-4 pl-4 pr-2 text-left transition-colors ${FOCUS} ${active ? "border-l-[#B9772B]" : "border-l-transparent hover:bg-[#F5F7F2]"
+                    className={`flex w-full cursor-pointer items-center gap-4 border-b border-l-2 border-b-[#DDE4CB] py-4 pl-4 pr-2 text-left transition-colors ${FOCUS} ${active ? "border-l-[#8AA52A]" : "border-l-transparent hover:bg-[#F5F7EB]"
                       }`}
                   >
                     <span
                       aria-hidden="true"
                       className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-sm font-heading font-bold ${active
-                          ? "bg-[#1F3A2A] text-white"
-                          : "border border-[#B5C3B3] text-[#1F3A2A]"
+                          ? "bg-[#3C4A1C] text-white"
+                          : "border border-[#BDC7A2] text-[#3C4A1C]"
                         }`}
                     >
                       {s.initials}
@@ -344,13 +344,13 @@ export default function CareerPage() {
                     <span className="min-w-0">
                       <span
                         className={`block font-heading ${active
-                            ? "font-bold text-[#14261C]"
-                            : "font-semibold text-[#3D4740]"
+                            ? "font-bold text-[#283213]"
+                            : "font-semibold text-[#3E4630]"
                           }`}
                       >
                         {s.name}
                       </span>
-                      <span className="block text-sm text-[#5F6D63]">
+                      <span className="block text-sm text-[#616B4B]">
                         {s.role}
                       </span>
                     </span>
@@ -366,15 +366,15 @@ export default function CareerPage() {
       <section id="milestones" className="scroll-mt-6 py-16 md:py-24">
         <div className="mx-auto w-full max-w-[1200px] px-5 md:px-10">
           <div className="grid gap-4 md:grid-cols-12 md:gap-10">
-            <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#14261C] md:col-span-7 md:text-4xl">
+            <h2 className="text-3xl font-heading font-bold leading-tight tracking-tight text-[#283213] md:col-span-7 md:text-4xl">
               {t.milestonesTitle}
             </h2>
-            <p className="text-base leading-relaxed text-[#5F6D63] md:col-span-5 md:self-end">
+            <p className="text-base leading-relaxed text-[#616B4B] md:col-span-5 md:self-end">
               {t.milestonesSubtitle}
             </p>
           </div>
 
-          <div className="mt-10 rounded-lg bg-[#14261C] p-6 text-white md:p-12">
+          <div className="mt-10 rounded-lg bg-[#283213] p-6 text-white md:p-12">
             <div
               key={milestoneIdx}
               id="milestone-panel"
@@ -385,7 +385,7 @@ export default function CareerPage() {
               <h3 className="text-2xl font-heading font-bold leading-tight md:text-4xl">
                 {activeMilestone.caption}
               </h3>
-              <p className="mt-4 text-base leading-relaxed text-[#DCE7DD]">
+              <p className="mt-4 text-base leading-relaxed text-[#E2EACA]">
                 {activeMilestone.desc}
               </p>
             </div>
@@ -424,7 +424,7 @@ export default function CareerPage() {
                     >
                       <span
                         aria-hidden="true"
-                        className={`block h-[3px] w-full transition-colors ${active ? "bg-[#E2B26B]" : "bg-white/25"
+                        className={`block h-[3px] w-full transition-colors ${active ? "bg-[#C4DA63]" : "bg-white/25"
                           }`}
                       />
                       <span

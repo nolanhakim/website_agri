@@ -106,36 +106,6 @@ const FOOTER_COPY: Record<
     copyright:
       "Hak Cipta © 2026 AGRI — Sumber Daya Alam Indonesia. Seluruh Hak Dilindungi.",
   },
-  ZH: {
-    tagline: "高品质印尼天然资源",
-    desc: "立足印度尼西亚的 B2B 出口商、生产商与整合商，将经认证的印尼原产地直连全球工业市场。",
-    contactLabel: "出口服务台",
-    cols: {
-      commodities: "核心商品",
-      company: "关于企业",
-      compliance: "合规与物流",
-      inquiries: "商务咨询",
-    },
-    links: {
-      briquettes: "椰壳活性炭块",
-      patchouli: "广藿香精油",
-      clove: "丁香精油",
-      teakLeaves: "干制柚木叶",
-      timber: "SVLK 认证木材",
-      about: "关于 AGRI",
-      farmers: "合作农户网络",
-      sustainability: "可持续发展",
-      media: "媒体与画册",
-      qc: "实验室质检",
-      docs: "出口单证 (COA / SVLK)",
-      calculator: "集装箱装载测算",
-      ports: "装运港口",
-      rfq: "申请报价 (RFQ)",
-      sample: "申请实验室样品",
-      whatsapp: "WhatsApp 商务直连",
-    },
-    copyright: "版权所有 © 2026 AGRI — 印度尼西亚天然资源。保留所有权利。",
-  },
 };
 
 export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
@@ -150,7 +120,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
             onJumpToPage(pageZeroBased);
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
-          className="text-left text-xs text-[#EDF2EE]/80 hover:text-white transition-colors cursor-pointer"
+          className="text-left text-xs text-[#F0F4E4]/80 hover:text-white transition-colors cursor-pointer"
         >
           {label}
         </button>
@@ -159,7 +129,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
     return (
       <Link
         href="/"
-        className="text-xs text-[#EDF2EE]/80 hover:text-white transition-colors"
+        className="text-xs text-[#F0F4E4]/80 hover:text-white transition-colors"
       >
         {label}
       </Link>
@@ -167,7 +137,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
   };
 
   return (
-    <footer className="w-full bg-[#2B3D32] text-white relative overflow-hidden">
+    <footer className="w-full bg-[#34401A] text-white relative overflow-hidden">
       {/* Subtle Tropical Botanical Line Overlay (8-10% opacity per design.md) */}
       <svg
         aria-hidden="true"
@@ -189,17 +159,17 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
           <div className="lg:col-span-4 space-y-4">
             <div>
               <AgriLogo variant="light" size="md" />
-              <div className="text-[11px] text-[#7D9985] font-medium mt-1.5">
+              <div className="text-[11px] text-[#A5C639] font-medium mt-1.5">
                 {t.tagline}
               </div>
             </div>
 
-            <p className="text-xs text-[#EDF2EE]/80 leading-relaxed max-w-sm">
+            <p className="text-xs text-[#F0F4E4]/80 leading-relaxed max-w-sm">
               {t.desc}
             </p>
 
-            <div className="pt-1 space-y-1.5 text-xs font-mono-tech text-[#EDF2EE]/85">
-              <div className="text-[10px] font-sans uppercase tracking-widest text-[#C48B3F] font-semibold">
+            <div className="pt-1 space-y-1.5 text-xs font-mono-tech text-[#F0F4E4]/85">
+              <div className="text-[10px] font-sans uppercase tracking-widest text-[#8AA52A] font-semibold">
                 {t.contactLabel}
               </div>
               <div>
@@ -210,7 +180,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
                   export@agri-indonesia.com
                 </a>
               </div>
-              <div className="text-[11px] text-[#EDF2EE]/65">
+              <div className="text-[11px] text-[#F0F4E4]/65">
                 IDSRG · IDSUB · IDTPP (Indonesia)
               </div>
             </div>
@@ -267,7 +237,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
                     href="https://wa.me/628110000000?text=Hello%20AGRI%20Export%20Team"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs text-[#D7A45E] hover:text-white transition-colors"
+                    className="text-xs text-[#C4DA63] hover:text-white transition-colors"
                   >
                     {t.links.whatsapp}
                   </a>
@@ -280,7 +250,6 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
                     [
                       { value: "EN", label: "EN" },
                       { value: "ID", label: "ID" },
-                      { value: "ZH", label: "中文" },
                     ] as const
                   ).map((l, idx) => (
                     <React.Fragment key={l.value}>
@@ -290,7 +259,7 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
                         onClick={() => onLocaleChange(l.value)}
                         className={`cursor-pointer transition-colors ${locale === l.value
                             ? "text-white font-bold"
-                            : "text-[#EDF2EE]/60 hover:text-white"
+                            : "text-[#F0F4E4]/60 hover:text-white"
                           }`}
                       >
                         {l.label}
@@ -304,9 +273,9 @@ export function Footer({ locale, onLocaleChange, onJumpToPage }: FooterProps) {
         </div>
       </div>
 
-      {/* Bottom Copyright Bar (#1C2921 Midnight Moss per design.md) */}
-      <div className="w-full bg-[#1C2921] py-3.5 px-4 text-center">
-        <p className="text-[11px] text-[#EDF2EE]/75 font-mono-tech">
+      {/* Bottom Copyright Bar (#222B10 Midnight Moss per design.md) */}
+      <div className="w-full bg-[#222B10] py-3.5 px-4 text-center">
+        <p className="text-[11px] text-[#F0F4E4]/75 font-mono-tech">
           {t.copyright}
         </p>
       </div>

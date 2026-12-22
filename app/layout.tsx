@@ -22,7 +22,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AGRI",
+  title: {
+    default: "AGRI",
+    template: "%s | AGRI",
+  },
   description:
     "B2B Exporter, Manufacturer & Aggregator of Indonesian Commodities: Coconut Charcoal Briquettes, Patchouli Oil, Clove Oil, Dried Teak Leaves, and SVLK Timber.",
 };
@@ -33,7 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#F5F3EE] text-[#3D4740] selection:bg-[#7D9985]/25 selection:text-[#1C2921]">
+      <body className="min-h-full flex flex-col bg-[#F6F4EB] text-[#3E4630] selection:bg-[#A5C639]/25 selection:text-[#222B10]">
         <LocaleProvider>{children}</LocaleProvider>
       </body>
     </html>

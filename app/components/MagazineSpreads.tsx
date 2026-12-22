@@ -33,7 +33,7 @@ interface SpreadBuilderProps {
 
 function PageFooter({ pageNum, label }: { pageNum: number; label: string }) {
   return (
-    <div className="mt-auto pt-2 border-t border-[#DCE3DD]/70 flex items-center justify-between text-[10px] font-mono-tech text-[#6D7A71]">
+    <div className="mt-auto pt-2 border-t border-[#DEE5CE]/70 flex items-center justify-between text-[10px] font-mono-tech text-[#6C745A]">
       <span>AGRI · {label}</span>
       <span>{String(pageNum).padStart(2, "0")}</span>
     </div>
@@ -59,7 +59,7 @@ function CommodityMagazineCard({
   const badge = tr?.badge ?? commodity.badge;
 
   return (
-    <div className="rounded-xl bg-white border border-[#DCE3DD] shadow-[0_6px_22px_rgba(43,61,50,0.06)] overflow-hidden flex flex-col sm:flex-row">
+    <div className="rounded-xl bg-white border border-[#DEE5CE] shadow-[0_6px_22px_rgba(52, 64, 26,0.06)] overflow-hidden flex flex-col sm:flex-row">
       {/* Left Sage Panel with overlapping illustration */}
       <div className="sm:w-[34%] sage-canopy-gradient p-3 flex flex-col items-center justify-between text-white relative">
         <span className="self-start px-2 py-0.5 rounded-full bg-white/15 text-[9px] font-mono-tech tracking-wider">
@@ -68,7 +68,7 @@ function CommodityMagazineCard({
         <div className="my-1 transform sm:scale-105">
           <CommodityIllustration id={commodity.id} />
         </div>
-        <span className="text-[9px] font-semibold uppercase tracking-wider text-[#EDF2EE]/90 text-center">
+        <span className="text-[9px] font-semibold uppercase tracking-wider text-[#F0F4E4]/90 text-center">
           {badge}
         </span>
       </div>
@@ -77,16 +77,16 @@ function CommodityMagazineCard({
       <div className="sm:w-[66%] p-3.5 flex flex-col justify-between gap-2">
         <div>
           <div className="flex items-center justify-between gap-2">
-            <span className="text-[10px] font-mono-tech text-[#C48B3F] font-semibold">
+            <span className="text-[10px] font-mono-tech text-[#8AA52A] font-semibold">
               {t.commodityCommon.labelPrefix} {commodity.code}
             </span>
           </div>
-          <h3 className="text-base font-bold text-[#2B3D32] leading-snug">
+          <h3 className="text-base font-bold text-[#34401A] leading-snug">
             {name}
           </h3>
-          <p className="text-[11px] text-[#6D7A71] font-medium">{botanical}</p>
+          <p className="text-[11px] text-[#6C745A] font-medium">{botanical}</p>
           {!compact && (
-            <p className="mt-1.5 text-[11px] text-[#3D4740] leading-relaxed">
+            <p className="mt-1.5 text-[11px] text-[#3E4630] leading-relaxed">
               {application}
             </p>
           )}
@@ -97,12 +97,12 @@ function CommodityMagazineCard({
           {commodity.specs.slice(0, compact ? 4 : 6).map((spec, idx) => (
             <div
               key={spec.label}
-              className="px-2 py-1 rounded bg-[#EDF2EE]/75 border border-[#DCE3DD]/70"
+              className="px-2 py-1 rounded bg-[#F0F4E4]/75 border border-[#DEE5CE]/70"
             >
-              <div className="text-[9px] text-[#6D7A71] truncate">
+              <div className="text-[9px] text-[#6C745A] truncate">
                 {tr?.specLabels[idx] ?? spec.label}
               </div>
-              <div className="text-[10.5px] font-mono-tech font-semibold text-[#2B3D32] truncate">
+              <div className="text-[10.5px] font-mono-tech font-semibold text-[#34401A] truncate">
                 {spec.value}
               </div>
             </div>
@@ -110,13 +110,13 @@ function CommodityMagazineCard({
         </div>
 
         <div className="flex items-center justify-between gap-2 pt-1">
-          <span className="text-[9.5px] text-[#6D7A71] truncate max-w-[56%]">
+          <span className="text-[9.5px] text-[#6C745A] truncate max-w-[56%]">
             {packaging}
           </span>
           <button
             type="button"
             onClick={() => onOpenRfq({ commodityId: commodity.id })}
-            className="shrink-0 px-3 py-1.5 rounded-md bg-[#2B3D32] text-white text-[10.5px] font-semibold hover:bg-[#7D9985] transition-colors cursor-pointer"
+            className="shrink-0 px-3 py-1.5 rounded-md bg-[#34401A] text-white text-[10.5px] font-semibold hover:bg-[#A5C639] hover:text-[#283213] transition-colors cursor-pointer"
           >
             {t.commodityCommon.requestQuote} &gt;
           </button>
@@ -153,16 +153,16 @@ function ContainerCalculatorWidget({
   return (
     <div
       data-interactive="true"
-      className="rounded-xl bg-white border border-[#DCE3DD] shadow-[0_8px_24px_rgba(43,61,50,0.06)] p-4 space-y-3"
+      className="rounded-xl bg-white border border-[#DEE5CE] shadow-[0_8px_24px_rgba(52, 64, 26,0.06)] p-4 space-y-3"
     >
       <div>
-        <label className="block text-[10px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+        <label className="block text-[10px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
           {t.calculator.selectLabel}
         </label>
         <select
           value={presetId}
           onChange={(e) => setPresetId(e.target.value)}
-          className="w-full px-2.5 py-1.5 rounded-md border border-[#DCE3DD] bg-[#F7F9F7] text-xs text-[#2B3D32] font-medium focus:outline-none focus:border-[#7D9985]"
+          className="w-full px-2.5 py-1.5 rounded-md border border-[#DEE5CE] bg-[#F7F9F0] text-xs text-[#34401A] font-medium focus:outline-none focus:border-[#A5C639]"
         >
           {CONTAINER_PRESETS.map((p) => (
             <option key={p.id} value={p.id}>
@@ -173,7 +173,7 @@ function ContainerCalculatorWidget({
       </div>
 
       <div>
-        <label className="block text-[10px] font-semibold uppercase tracking-wider text-[#6D7A71] mb-1">
+        <label className="block text-[10px] font-semibold uppercase tracking-wider text-[#6C745A] mb-1">
           {t.calculator.sizeLabel}
         </label>
         <div className="grid grid-cols-2 gap-2">
@@ -189,8 +189,8 @@ function ContainerCalculatorWidget({
               onClick={() => setContainerType(c.id)}
               className={`py-1.5 rounded-md border text-xs font-mono-tech font-semibold transition-colors cursor-pointer ${
                 containerType === c.id
-                  ? "bg-[#2B3D32] border-[#2B3D32] text-white"
-                  : "bg-[#F7F9F7] border-[#DCE3DD] text-[#3D4740] hover:border-[#7D9985]"
+                  ? "bg-[#34401A] border-[#34401A] text-white"
+                  : "bg-[#F7F9F0] border-[#DEE5CE] text-[#3E4630] hover:border-[#A5C639]"
               }`}
             >
               {c.label}
@@ -200,25 +200,25 @@ function ContainerCalculatorWidget({
       </div>
 
       <div className="grid grid-cols-2 gap-2.5 pt-1">
-        <div className="p-2.5 rounded-lg bg-[#EDF2EE] border border-[#DCE3DD]">
-          <div className="text-[10px] text-[#6D7A71]">
+        <div className="p-2.5 rounded-lg bg-[#F0F4E4] border border-[#DEE5CE]">
+          <div className="text-[10px] text-[#6C745A]">
             {t.calculator.estimatedLoad}
           </div>
-          <div className="text-lg font-bold font-mono-tech text-[#2B3D32]">
+          <div className="text-lg font-bold font-mono-tech text-[#34401A]">
             {units.toLocaleString()}
           </div>
-          <div className="text-[10px] text-[#3D4740]">
+          <div className="text-[10px] text-[#3E4630]">
             {presetTr?.unitName ?? preset.unitName}
           </div>
         </div>
-        <div className="p-2.5 rounded-lg bg-[#EDF2EE] border border-[#DCE3DD]">
-          <div className="text-[10px] text-[#6D7A71]">
+        <div className="p-2.5 rounded-lg bg-[#F0F4E4] border border-[#DEE5CE]">
+          <div className="text-[10px] text-[#6C745A]">
             {t.calculator.netTonnage}
           </div>
-          <div className="text-lg font-bold font-mono-tech text-[#C48B3F]">
+          <div className="text-lg font-bold font-mono-tech text-[#8AA52A]">
             {tons.toFixed(1)} MT
           </div>
-          <div className="text-[10px] text-[#3D4740] truncate">
+          <div className="text-[10px] text-[#3E4630] truncate">
             POL: {preset.port}
           </div>
         </div>
@@ -233,7 +233,7 @@ function ContainerCalculatorWidget({
             notes: `Calculated load: ${units} ${preset.unitName} (~${tons} MT) via ${preset.port}.`,
           })
         }
-        className="w-full py-2 rounded-md bg-[#7D9985] text-white text-xs font-semibold hover:bg-[#2B3D32] transition-colors cursor-pointer"
+        className="w-full py-2 rounded-md bg-[#A5C639] text-[#283213] text-xs font-semibold hover:bg-[#34401A] transition-colors cursor-pointer"
       >
         {t.calculator.ctaButton}
       </button>
@@ -260,8 +260,8 @@ function ComplianceHubWidget({ t }: { t: MagazinePageCopy }) {
               onClick={() => setSelectedCode(doc.code)}
               className={`p-2.5 rounded-lg border text-left transition-all cursor-pointer ${
                 active
-                  ? "bg-[#2B3D32] border-[#2B3D32] text-white shadow-sm"
-                  : "bg-white border-[#DCE3DD] text-[#2B3D32] hover:border-[#7D9985]"
+                  ? "bg-[#34401A] border-[#34401A] text-white shadow-sm"
+                  : "bg-white border-[#DEE5CE] text-[#34401A] hover:border-[#A5C639]"
               }`}
             >
               <div className="text-xs font-mono-tech font-bold">
@@ -269,7 +269,7 @@ function ComplianceHubWidget({ t }: { t: MagazinePageCopy }) {
               </div>
               <div
                 className={`text-[9.5px] mt-0.5 truncate ${
-                  active ? "text-[#EDF2EE]/80" : "text-[#6D7A71]"
+                  active ? "text-[#F0F4E4]/80" : "text-[#6C745A]"
                 }`}
               >
                 {docTr?.title ?? doc.title}
@@ -279,16 +279,16 @@ function ComplianceHubWidget({ t }: { t: MagazinePageCopy }) {
         })}
       </div>
 
-      <div className="p-3.5 rounded-xl bg-[#EDF2EE] border border-[#DCE3DD]">
+      <div className="p-3.5 rounded-xl bg-[#F0F4E4] border border-[#DEE5CE]">
         <div className="flex items-center justify-between">
-          <span className="text-xs font-bold text-[#2B3D32]">
+          <span className="text-xs font-bold text-[#34401A]">
             {activeTr?.title ?? activeDoc.title} ({activeDoc.code})
           </span>
-          <span className="px-2 py-0.5 rounded-full bg-[#7D9985] text-white text-[9px] font-semibold">
+          <span className="px-2 py-0.5 rounded-full bg-[#A5C639] text-[#283213] text-[9px] font-semibold">
             {t.compliance.verified}
           </span>
         </div>
-        <p className="mt-1.5 text-xs text-[#3D4740] leading-relaxed">
+        <p className="mt-1.5 text-xs text-[#3E4630] leading-relaxed">
           {activeTr?.desc ?? activeDoc.desc}
         </p>
       </div>
@@ -312,19 +312,19 @@ export function buildMagazineSheets({
       front: (
         <div className="h-full p-6 md:p-8 flex flex-col justify-between relative">
           <div className="flex items-center justify-between">
-            <span className="px-2.5 py-1 rounded bg-[#E6E2D8] text-[#2B3D32] text-[10px] font-mono-tech font-semibold tracking-widest uppercase">
+            <span className="px-2.5 py-1 rounded bg-[#E8E7D9] text-[#34401A] text-[10px] font-mono-tech font-semibold tracking-widest uppercase">
               {t.cover.issueBadge}
             </span>
-            <span className="text-[10px] font-mono-tech text-[#6D7A71] uppercase tracking-wider">
+            <span className="text-[10px] font-mono-tech text-[#6C745A] uppercase tracking-wider">
               {t.cover.editionBadge}
             </span>
           </div>
 
           <div className="mt-2">
-            <h1 className="text-5xl md:text-6xl font-extrabold tracking-[-0.04em] text-[#1C2921] leading-none">
+            <h1 className="text-5xl md:text-6xl font-extrabold tracking-[-0.04em] text-[#222B10] leading-none">
               AGRI
             </h1>
-            <p className="mt-1 text-xs font-medium text-[#7D9985] tracking-wide uppercase">
+            <p className="mt-1 text-xs font-medium text-[#708820] tracking-wide uppercase">
               {copy.tagline}
             </p>
           </div>
@@ -334,28 +334,28 @@ export function buildMagazineSheets({
           </div>
 
           <div className="space-y-2.5">
-            <div className="p-3 rounded-xl bg-[#7D9985]/20 backdrop-blur-md border border-[#7D9985]/35 flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-[#2B3D32] text-white flex items-center justify-center text-xs font-bold shrink-0">
+            <div className="p-3 rounded-xl bg-[#A5C639]/20 backdrop-blur-md border border-[#A5C639]/35 flex items-center gap-3">
+              <div className="w-8 h-8 rounded-full bg-[#34401A] text-white flex items-center justify-center text-xs font-bold shrink-0">
                 ✦
               </div>
               <div>
-                <div className="text-xs font-bold text-[#1C2921]">
+                <div className="text-xs font-bold text-[#222B10]">
                   {t.cover.purityTitle}
                 </div>
-                <div className="text-[10.5px] text-[#3D4740]">
+                <div className="text-[10.5px] text-[#3E4630]">
                   {t.cover.purityDesc}
                 </div>
               </div>
             </div>
 
             <div className="flex items-center justify-between gap-2">
-              <p className="text-xs font-semibold text-[#2B3D32] leading-snug max-w-[65%]">
+              <p className="text-xs font-semibold text-[#34401A] leading-snug max-w-[65%]">
                 {copy.heroHeadline}
               </p>
               <button
                 type="button"
                 onClick={() => onJumpToSpread(1)}
-                className="px-3.5 py-2 rounded-full bg-[#2B3D32] text-white text-[11px] font-semibold hover:bg-[#7D9985] transition-colors cursor-pointer shrink-0"
+                className="px-3.5 py-2 rounded-full bg-[#34401A] text-white text-[11px] font-semibold hover:bg-[#A5C639] hover:text-[#283213] transition-colors cursor-pointer shrink-0"
               >
                 {copy.openMagazine} →
               </button>
@@ -366,18 +366,18 @@ export function buildMagazineSheets({
       back: (
         <div className="h-full p-6 md:p-8 flex flex-col">
           <div className="flex items-center justify-between">
-            <span className="px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+            <span className="px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
               {t.index.pill}
             </span>
-            <span className="text-[10px] font-mono-tech text-[#6D7A71]">
+            <span className="text-[10px] font-mono-tech text-[#6C745A]">
               EN · ID · CN
             </span>
           </div>
 
-          <h2 className="mt-3 text-2xl font-bold text-[#2B3D32] tracking-tight">
+          <h2 className="mt-3 text-2xl font-bold text-[#34401A] tracking-tight">
             {t.index.title}
           </h2>
-          <p className="mt-1 text-xs text-[#6D7A71] leading-relaxed">
+          <p className="mt-1 text-xs text-[#6C745A] leading-relaxed">
             {t.index.subtitle}
           </p>
 
@@ -387,34 +387,34 @@ export function buildMagazineSheets({
                 key={ch.label}
                 type="button"
                 onClick={() => onJumpToSpread(ch.spreadIndex)}
-                className="w-full flex items-center justify-between px-3.5 py-2 rounded-lg bg-white border border-[#DCE3DD] hover:border-[#7D9985] hover:bg-[#EDF2EE]/50 transition-all text-left group cursor-pointer"
+                className="w-full flex items-center justify-between px-3.5 py-2 rounded-lg bg-white border border-[#DEE5CE] hover:border-[#A5C639] hover:bg-[#F0F4E4]/50 transition-all text-left group cursor-pointer"
               >
                 <div className="flex items-center gap-3">
-                  <span className="text-xs font-mono-tech font-semibold text-[#C48B3F]">
+                  <span className="text-xs font-mono-tech font-semibold text-[#8AA52A]">
                     0{idx + 1}
                   </span>
-                  <span className="text-xs font-semibold text-[#2B3D32] group-hover:text-[#1C2921]">
+                  <span className="text-xs font-semibold text-[#34401A] group-hover:text-[#222B10]">
                     {t.index.chapters[idx] ?? ch.label}
                   </span>
                 </div>
-                <span className="text-[11px] font-mono-tech text-[#6D7A71] group-hover:text-[#2B3D32]">
+                <span className="text-[11px] font-mono-tech text-[#6C745A] group-hover:text-[#34401A]">
                   p. {ch.pageRange} →
                 </span>
               </button>
             ))}
           </div>
 
-          <div className="mt-auto mb-2.5 p-3 rounded-xl bg-[#EDF2EE] border border-[#DCE3DD]">
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-[#2B3D32]">
+          <div className="mt-auto mb-2.5 p-3 rounded-xl bg-[#F0F4E4] border border-[#DEE5CE]">
+            <div className="text-[10px] font-semibold uppercase tracking-wider text-[#34401A]">
               {t.index.procurementTitle}
             </div>
-            <p className="mt-1 text-[11px] text-[#3D4740]">
+            <p className="mt-1 text-[11px] text-[#3E4630]">
               {t.index.procurementDesc}
             </p>
             <button
               type="button"
               onClick={() => onOpenRfq()}
-              className="mt-2 px-3 py-1.5 rounded-md bg-[#2B3D32] text-white text-[11px] font-semibold hover:bg-[#7D9985] transition-colors cursor-pointer"
+              className="mt-2 px-3 py-1.5 rounded-md bg-[#34401A] text-white text-[11px] font-semibold hover:bg-[#A5C639] hover:text-[#283213] transition-colors cursor-pointer"
             >
               {copy.requestQuote} →
             </button>
@@ -431,15 +431,15 @@ export function buildMagazineSheets({
       backPageNum: 4,
       front: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.about.pill}
           </span>
 
-          <h2 className="mt-3 text-2xl font-bold text-[#2B3D32] leading-tight tracking-tight">
+          <h2 className="mt-3 text-2xl font-bold text-[#34401A] leading-tight tracking-tight">
             {t.about.title}
           </h2>
 
-          <p className="mt-2 text-xs text-[#3D4740] leading-relaxed">
+          <p className="mt-2 text-xs text-[#3E4630] leading-relaxed">
             {t.about.body}
           </p>
 
@@ -450,19 +450,19 @@ export function buildMagazineSheets({
           </div>
 
           <div className="grid grid-cols-2 gap-3 mb-2.5">
-            <div className="p-3 rounded-xl bg-white border border-[#DCE3DD] shadow-[0_6px_20px_rgba(43,61,50,0.05)]">
-              <div className="text-xl font-bold font-mono-tech text-[#2B3D32]">
+            <div className="p-3 rounded-xl bg-white border border-[#DEE5CE] shadow-[0_6px_20px_rgba(52, 64, 26,0.05)]">
+              <div className="text-xl font-bold font-mono-tech text-[#34401A]">
                 1,500+
               </div>
-              <div className="text-[10.5px] text-[#6D7A71]">
+              <div className="text-[10.5px] text-[#6C745A]">
                 {t.about.farmersLabel}
               </div>
             </div>
-            <div className="p-3 rounded-xl bg-white border border-[#DCE3DD] shadow-[0_6px_20px_rgba(43,61,50,0.05)]">
-              <div className="text-xl font-bold font-mono-tech text-[#C48B3F]">
+            <div className="p-3 rounded-xl bg-white border border-[#DEE5CE] shadow-[0_6px_20px_rgba(52, 64, 26,0.05)]">
+              <div className="text-xl font-bold font-mono-tech text-[#8AA52A]">
                 {t.about.commoditiesCount}
               </div>
-              <div className="text-[10.5px] text-[#6D7A71]">
+              <div className="text-[10.5px] text-[#6C745A]">
                 {t.about.commoditiesLabel}
               </div>
             </div>
@@ -473,14 +473,14 @@ export function buildMagazineSheets({
       ),
       back: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.capacity.pill}
           </span>
 
-          <h2 className="mt-3 text-2xl font-bold text-[#2B3D32] leading-tight tracking-tight">
+          <h2 className="mt-3 text-2xl font-bold text-[#34401A] leading-tight tracking-tight">
             {t.capacity.title}
           </h2>
-          <p className="mt-1 text-xs text-[#6D7A71]">{t.capacity.subtitle}</p>
+          <p className="mt-1 text-xs text-[#6C745A]">{t.capacity.subtitle}</p>
 
           <div className="mt-3 grid grid-cols-2 gap-3 my-auto">
             <div className="col-span-2 p-4 rounded-xl sage-canopy-gradient text-white flex items-center justify-between gap-4">
@@ -489,15 +489,15 @@ export function buildMagazineSheets({
                 <div className="text-xs font-semibold mt-0.5">
                   {t.capacity.labTestedTitle}
                 </div>
-                <div className="text-[10.5px] text-[#EDF2EE]/80 mt-1">
+                <div className="text-[10.5px] text-[#F0F4E4]/80 mt-1">
                   {t.capacity.labTestedDesc}
                 </div>
               </div>
               <div className="text-right shrink-0 border-l border-white/20 pl-4">
-                <div className="text-2xl font-bold font-mono-tech text-[#D7A45E]">
+                <div className="text-2xl font-bold font-mono-tech text-[#C4DA63]">
                   24h
                 </div>
-                <div className="text-[10px] text-[#EDF2EE]/90">
+                <div className="text-[10px] text-[#F0F4E4]/90">
                   {t.capacity.slaLabel}
                 </div>
               </div>
@@ -508,7 +508,7 @@ export function buildMagazineSheets({
               <div className="text-xs font-semibold mt-1">
                 {t.capacity.fclTitle}
               </div>
-              <p className="text-[10.5px] text-[#EDF2EE]/80 mt-1">
+              <p className="text-[10.5px] text-[#F0F4E4]/80 mt-1">
                 {t.capacity.fclDesc}
               </p>
             </div>
@@ -520,7 +520,7 @@ export function buildMagazineSheets({
               <div className="text-xs font-semibold mt-1">
                 {t.capacity.originsTitle}
               </div>
-              <p className="text-[10.5px] text-[#EDF2EE]/80 mt-1">
+              <p className="text-[10.5px] text-[#F0F4E4]/80 mt-1">
                 {t.capacity.originsDesc}
               </p>
             </div>
@@ -538,10 +538,10 @@ export function buildMagazineSheets({
       front: (
         <div className="h-full p-6 md:p-8 flex flex-col">
           <div className="flex items-center justify-between">
-            <span className="px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+            <span className="px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
               {t.quality.pill}
             </span>
-            <span className="text-[10px] font-mono-tech text-[#C48B3F] font-semibold">
+            <span className="text-[10px] font-mono-tech text-[#8AA52A] font-semibold">
               {t.quality.badge}
             </span>
           </div>
@@ -552,14 +552,14 @@ export function buildMagazineSheets({
                 <div className="text-2xl font-bold font-mono-tech">
                   30%–34%+ PA
                 </div>
-                <span className="text-[10px] font-mono-tech text-[#D7A45E]">
+                <span className="text-[10px] font-mono-tech text-[#C4DA63]">
                   GC-MS VERIFIED
                 </span>
               </div>
               <div className="text-xs font-semibold mt-1">
                 {t.quality.paTitle}
               </div>
-              <p className="text-[10.5px] text-[#EDF2EE]/80 mt-1">
+              <p className="text-[10.5px] text-[#F0F4E4]/80 mt-1">
                 {t.quality.paDesc}
               </p>
             </div>
@@ -567,34 +567,34 @@ export function buildMagazineSheets({
             <div className="p-4 rounded-xl sage-canopy-gradient text-white">
               <div className="flex items-baseline justify-between">
                 <div className="text-2xl font-bold font-mono-tech">SVLK</div>
-                <span className="text-[10px] font-mono-tech text-[#D7A45E]">
+                <span className="text-[10px] font-mono-tech text-[#C4DA63]">
                   FLEGT / V-LEGAL
                 </span>
               </div>
               <div className="text-xs font-semibold mt-1">
                 {t.quality.svlkTitle}
               </div>
-              <p className="text-[10.5px] text-[#EDF2EE]/80 mt-1">
+              <p className="text-[10.5px] text-[#F0F4E4]/80 mt-1">
                 {t.quality.svlkDesc}
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-white border border-[#DCE3DD] flex items-center justify-between gap-3">
+            <div className="p-4 rounded-xl bg-white border border-[#DEE5CE] flex items-center justify-between gap-3">
               <div>
-                <div className="text-[10px] font-semibold uppercase tracking-wider text-[#7D9985]">
+                <div className="text-[10px] font-semibold uppercase tracking-wider text-[#708820]">
                   {t.quality.partnerEyebrow}
                 </div>
-                <div className="text-sm font-bold text-[#2B3D32] mt-0.5">
+                <div className="text-sm font-bold text-[#34401A] mt-0.5">
                   {t.quality.partnerTitle}
                 </div>
-                <p className="text-[10.5px] text-[#6D7A71] mt-1">
+                <p className="text-[10.5px] text-[#6C745A] mt-1">
                   {t.quality.partnerDesc}
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => onJumpToSpread(3)}
-                className="shrink-0 px-3 py-2 rounded-md bg-[#2B3D32] text-white text-[11px] font-semibold hover:bg-[#7D9985] transition-colors cursor-pointer"
+                className="shrink-0 px-3 py-2 rounded-md bg-[#34401A] text-white text-[11px] font-semibold hover:bg-[#A5C639] hover:text-[#283213] transition-colors cursor-pointer"
               >
                 {t.quality.ctaButton}
               </button>
@@ -606,13 +606,13 @@ export function buildMagazineSheets({
       ),
       back: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.commodityPages.p6Pill}
           </span>
-          <h2 className="mt-2 text-xl font-bold text-[#2B3D32] tracking-tight">
+          <h2 className="mt-2 text-xl font-bold text-[#34401A] tracking-tight">
             {t.commodityPages.p6Title}
           </h2>
-          <p className="text-xs text-[#6D7A71] mb-2">
+          <p className="text-xs text-[#6C745A] mb-2">
             {t.commodityPages.p6Desc}
           </p>
 
@@ -635,13 +635,13 @@ export function buildMagazineSheets({
       backPageNum: 8,
       front: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.commodityPages.p7Pill}
           </span>
-          <h2 className="mt-2 text-xl font-bold text-[#2B3D32] tracking-tight">
+          <h2 className="mt-2 text-xl font-bold text-[#34401A] tracking-tight">
             {t.commodityPages.p7Title}
           </h2>
-          <p className="text-xs text-[#6D7A71] mb-2">
+          <p className="text-xs text-[#6C745A] mb-2">
             {t.commodityPages.p7Desc}
           </p>
 
@@ -659,7 +659,7 @@ export function buildMagazineSheets({
       back: (
         <div className="h-full p-5 md:p-6 flex flex-col gap-2">
           <div className="flex items-center justify-between">
-            <span className="px-2.5 py-0.5 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
               {t.commodityPages.p8Pill}
             </span>
           </div>
@@ -690,13 +690,13 @@ export function buildMagazineSheets({
       backPageNum: 10,
       front: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.commodityPages.p9Pill}
           </span>
-          <h2 className="mt-2 text-xl font-bold text-[#2B3D32] tracking-tight">
+          <h2 className="mt-2 text-xl font-bold text-[#34401A] tracking-tight">
             {t.commodityPages.p9Title}
           </h2>
-          <p className="text-xs text-[#6D7A71] mb-2">
+          <p className="text-xs text-[#6C745A] mb-2">
             {t.commodityPages.p9Desc}
           </p>
 
@@ -713,13 +713,13 @@ export function buildMagazineSheets({
       ),
       back: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.compliance.pill}
           </span>
-          <h2 className="mt-2 text-xl font-bold text-[#2B3D32] tracking-tight">
+          <h2 className="mt-2 text-xl font-bold text-[#34401A] tracking-tight">
             {t.compliance.title}
           </h2>
-          <p className="mt-1 mb-2 text-xs text-[#6D7A71]">
+          <p className="mt-1 mb-2 text-xs text-[#6C745A]">
             {t.compliance.subtitle}
           </p>
 
@@ -727,11 +727,11 @@ export function buildMagazineSheets({
             <ComplianceHubWidget t={t} />
           </div>
 
-          <div className="mt-2.5 mb-2 p-3 rounded-lg bg-white border border-[#DCE3DD] flex items-center justify-between text-[11px]">
-            <span className="font-semibold text-[#2B3D32]">
+          <div className="mt-2.5 mb-2 p-3 rounded-lg bg-white border border-[#DEE5CE] flex items-center justify-between text-[11px]">
+            <span className="font-semibold text-[#34401A]">
               {t.compliance.portsLabel}
             </span>
-            <span className="font-mono-tech text-[#6D7A71]">
+            <span className="font-mono-tech text-[#6C745A]">
               IDSRG · IDSUB · IDTPP
             </span>
           </div>
@@ -747,13 +747,13 @@ export function buildMagazineSheets({
       backPageNum: 12,
       front: (
         <div className="h-full p-6 md:p-8 flex flex-col">
-          <span className="self-start px-2.5 py-1 rounded-full bg-[#EDF2EE] text-[#2B3D32] text-[10px] font-semibold uppercase tracking-[0.1em]">
+          <span className="self-start px-2.5 py-1 rounded-full bg-[#F0F4E4] text-[#34401A] text-[10px] font-semibold uppercase tracking-[0.1em]">
             {t.calculator.pill}
           </span>
-          <h2 className="mt-2 text-xl font-bold text-[#2B3D32] tracking-tight">
+          <h2 className="mt-2 text-xl font-bold text-[#34401A] tracking-tight">
             {t.calculator.title}
           </h2>
-          <p className="mt-1 mb-2 text-xs text-[#6D7A71]">
+          <p className="mt-1 mb-2 text-xs text-[#6C745A]">
             {t.calculator.subtitle}
           </p>
 
@@ -765,7 +765,7 @@ export function buildMagazineSheets({
         </div>
       ),
       back: (
-        <div className="h-full p-6 md:p-8 flex flex-col justify-between bg-[#2B3D32] text-white relative overflow-hidden">
+        <div className="h-full p-6 md:p-8 flex flex-col justify-between bg-[#34401A] text-white relative overflow-hidden">
           <div
             aria-hidden="true"
             className="absolute -right-20 -top-20 w-72 h-72 rounded-full border border-white/10 pointer-events-none"
@@ -773,19 +773,19 @@ export function buildMagazineSheets({
 
           <div className="flex items-center justify-between">
             <span className="text-lg font-extrabold tracking-tight">AGRI</span>
-            <span className="text-[10px] font-mono-tech text-[#EDF2EE]/70 uppercase">
+            <span className="text-[10px] font-mono-tech text-[#F0F4E4]/70 uppercase">
               {t.backCover.endLabel}
             </span>
           </div>
 
           <div className="space-y-4 my-auto">
-            <span className="inline-block px-2.5 py-1 rounded-full bg-white/10 text-[#D7A45E] text-[10px] font-semibold uppercase tracking-widest">
+            <span className="inline-block px-2.5 py-1 rounded-full bg-white/10 text-[#C4DA63] text-[10px] font-semibold uppercase tracking-widest">
               {t.backCover.deskBadge}
             </span>
             <h2 className="text-2xl md:text-3xl font-bold leading-tight">
               {t.backCover.title}
             </h2>
-            <p className="text-xs text-[#EDF2EE]/80 leading-relaxed">
+            <p className="text-xs text-[#F0F4E4]/80 leading-relaxed">
               {t.backCover.desc}
             </p>
 
@@ -793,7 +793,7 @@ export function buildMagazineSheets({
               <button
                 type="button"
                 onClick={() => onOpenRfq()}
-                className="px-4 py-2.5 rounded-md bg-[#C48B3F] text-white text-xs font-semibold hover:bg-[#b07b34] transition-colors cursor-pointer"
+                className="px-4 py-2.5 rounded-md bg-[#8AA52A] text-[#283213] text-xs font-semibold hover:bg-[#718A21] transition-colors cursor-pointer"
               >
                 {copy.requestQuote} →
               </button>
@@ -807,7 +807,7 @@ export function buildMagazineSheets({
             </div>
           </div>
 
-          <div className="pt-3 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[10px] text-[#EDF2EE]/70 font-mono-tech">
+          <div className="pt-3 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[10px] text-[#F0F4E4]/70 font-mono-tech">
             <span>export@agri-indonesia.com</span>
             <span>{t.backCover.copyright}</span>
           </div>
