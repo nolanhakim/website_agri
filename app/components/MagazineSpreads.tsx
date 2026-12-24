@@ -59,13 +59,21 @@ function CommodityMagazineCard({
   const badge = tr?.badge ?? commodity.badge;
 
   return (
-    <div className="rounded-xl bg-white border border-[#DEE5CE] shadow-[0_6px_22px_rgba(52, 64, 26,0.06)] overflow-hidden flex flex-col sm:flex-row">
+    <div
+      className={`rounded-xl bg-white border border-[#DEE5CE] shadow-[0_6px_22px_rgba(52, 64, 26,0.06)] overflow-hidden flex ${
+        compact ? "flex-row" : "flex-col sm:flex-row"
+      }`}
+    >
       {/* Left Sage Panel with overlapping illustration */}
-      <div className="sm:w-[34%] sage-canopy-gradient p-3 flex flex-col items-center justify-between text-white relative">
+      <div
+        className={`sage-canopy-gradient p-3 flex flex-col items-center justify-between text-white relative ${
+          compact ? "w-[34%]" : "sm:w-[34%]"
+        }`}
+      >
         <span className="self-start px-2 py-0.5 rounded-full bg-white/15 text-[9px] font-mono-tech tracking-wider">
           {commodity.hsCode}
         </span>
-        <div className="my-1 transform sm:scale-105">
+        <div className={`my-1 ${compact ? "scale-75" : "transform sm:scale-105"}`}>
           <CommodityIllustration id={commodity.id} />
         </div>
         <span className="text-[9px] font-semibold uppercase tracking-wider text-[#F0F4E4]/90 text-center">
@@ -74,7 +82,11 @@ function CommodityMagazineCard({
       </div>
 
       {/* Right Content Panel */}
-      <div className="sm:w-[66%] p-3.5 flex flex-col justify-between gap-2">
+      <div
+        className={`p-3.5 flex flex-col justify-between gap-2 ${
+          compact ? "w-[66%]" : "sm:w-[66%]"
+        }`}
+      >
         <div>
           <div className="flex items-center justify-between gap-2">
             <span className="text-[10px] font-mono-tech text-[#8AA52A] font-semibold">
@@ -370,7 +382,7 @@ export function buildMagazineSheets({
               {t.index.pill}
             </span>
             <span className="text-[10px] font-mono-tech text-[#6C745A]">
-              EN · ID · CN
+              EN · ID
             </span>
           </div>
 

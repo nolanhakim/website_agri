@@ -89,7 +89,7 @@ export default function HomePage() {
             pages={pages}
             className="w-full h-[64vh] min-h-[380px] max-h-[540px] md:h-[68vh] md:max-h-[620px]"
             layout="auto"
-            pageAspect={0.75}
+            pageAspect={4 / 3}
             paper={{
               showThrough: 0.04,
               grainStrength: 0.06,

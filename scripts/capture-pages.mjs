@@ -5,13 +5,13 @@ import path from "node:path";
 const BASE_URL = process.env.BASE_URL || "http://localhost:3000";
 const OUT_DIR = path.join(process.cwd(), "public", "pages");
 const DATA_FILE = path.join(process.cwd(), "app", "data", "leafthrough-pages.ts");
-const LOCALES = ["EN", "ID", "ZH"];
+const LOCALES = ["EN", "ID"];
 const pad = (n) => String(n).padStart(2, "0");
 
 const browser = await chromium.launch();
 const context = await browser.newContext({
-  viewport: { width: 1440, height: 1080 },
-  deviceScaleFactor: 1,
+  viewport: { width: 540, height: 720 },
+  deviceScaleFactor: 2,
 });
 const page = await context.newPage();
 const result = {};
@@ -22,9 +22,12 @@ try {
     result[locale] = [];
 
     for (let pageNumber = 1; pageNumber <= 12; pageNumber++) {
-      await page.goto(`${BASE_URL}/render?locale=${locale}&page=${pageNumber}`, {
-        waitUntil: "networkidle",
-      });
+      await page.goto(
+        `${BASE_URL}/render?locale=${locale}&page=${pageNumber}&ratio=portrait`,
+        {
+          waitUntil: "networkidle",
+        }
+      );
       await page.addStyleTag({
         content: "nextjs-portal { display: none !important; }",
       });

@@ -17,7 +17,7 @@ export const LEAFTHROUGH_PAGES: Record<Locale, LeafThroughPage[]> = {
     {
       "src": "/pages/EN/02.webp",
       "alt": "AGRI Issue 01, EN page 2",
-      "text": "CONTENTS & INDEX\nEN · ID · CN\nInside Issue 01\n\nClick any section below to flip directly to the specification sheet, capacity metrics, or interactive container calculator.\n\n01\nAbout\np. 02–03 →\n02\nNumbers\np. 04–05 →\n03\nBriquettes & Patchouli\np. 06–07 →\n04\nClove, Teak & Timber\np. 08–09 →\n05\nCompliance & Calc\np. 10–11 →\n06\nBack Cover\np. 12 →\nDIRECT B2B PROCUREMENT\n\nNeed a custom OEM quotation or laboratory sample? Open our export desk anytime.\n\nRequest Quote →\nAGRI · INDEX\n02"
+      "text": "CONTENTS & INDEX\nEN · ID\nInside Issue 01\n\nClick any section below to flip directly to the specification sheet, capacity metrics, or interactive container calculator.\n\n01\nAbout\np. 02–03 →\n02\nNumbers\np. 04–05 →\n03\nBriquettes & Patchouli\np. 06–07 →\n04\nClove, Teak & Timber\np. 08–09 →\n05\nCompliance & Calc\np. 10–11 →\n06\nBack Cover\np. 12 →\nDIRECT B2B PROCUREMENT\n\nNeed a custom OEM quotation or laboratory sample? Open our export desk anytime.\n\nRequest Quote →\nAGRI · INDEX\n02"
     },
     {
       "src": "/pages/EN/03.webp",
@@ -79,7 +79,7 @@ export const LEAFTHROUGH_PAGES: Record<Locale, LeafThroughPage[]> = {
     {
       "src": "/pages/ID/02.webp",
       "alt": "AGRI Issue 01, ID page 2",
-      "text": "DAFTAR ISI & INDEKS\nEN · ID · CN\nIsi Edisi 01\n\nKlik bagian mana saja untuk langsung menuju lembar spesifikasi, kapasitas ekspor, atau kalkulator kontainer.\n\n01\nTentang Kami\np. 02–03 →\n02\nKapasitas Angka\np. 04–05 →\n03\nBriket & Nilam\np. 06–07 →\n04\nCengkeh, Daun Jati & Kayu\np. 08–09 →\n05\nKepatuhan & Kalkulator\np. 10–11 →\n06\nSampul Belakang\np. 12 →\nPENGADAAN B2B LANGSUNG\n\nButuh penawaran OEM khusus atau sampel uji lab? Hubungi tim ekspor kami kapan saja.\n\nMinta Penawaran →\nAGRI · INDEKS\n02"
+      "text": "DAFTAR ISI & INDEKS\nEN · ID\nIsi Edisi 01\n\nKlik bagian mana saja untuk langsung menuju lembar spesifikasi, kapasitas ekspor, atau kalkulator kontainer.\n\n01\nTentang Kami\np. 02–03 →\n02\nKapasitas Angka\np. 04–05 →\n03\nBriket & Nilam\np. 06–07 →\n04\nCengkeh, Daun Jati & Kayu\np. 08–09 →\n05\nKepatuhan & Kalkulator\np. 10–11 →\n06\nSampul Belakang\np. 12 →\nPENGADAAN B2B LANGSUNG\n\nButuh penawaran OEM khusus atau sampel uji lab? Hubungi tim ekspor kami kapan saja.\n\nMinta Penawaran →\nAGRI · INDEKS\n02"
     },
     {
       "src": "/pages/ID/03.webp",
@@ -131,5 +131,5 @@ export const LEAFTHROUGH_PAGES: Record<Locale, LeafThroughPage[]> = {
       "alt": "AGRI Issue 01, ID page 12",
       "text": "AGRI\nAKHIR EDISI 01\nMEJA EKSPOR B2B GLOBAL\nSiap Bermitra untuk Sumber Daya Alam Indonesia?\n\nMinta penawaran FOB/CIF atau pesan sampel teruji lab untuk Briket Kelapa, Minyak Nilam, Minyak Cengkeh, Daun Jati Kering, atau Kayu SVLK.\n\nMinta Penawaran →\nKembali ke Sampul\nexport@agri-indonesia.com\n© 2026 AGRI · Hak Cipta Dilindungi"
     }
-  ],
+  ]
 };

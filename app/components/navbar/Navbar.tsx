@@ -112,6 +112,16 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Kunci scroll body saat drawer mobile terbuka
+  useEffect(() => {
+    if (!open) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [open]);
+
   // Tutup panel mobile atau mega menu dengan Escape
   useEffect(() => {
     if (!open && !activeMenu) return;
@@ -161,6 +171,7 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
   );
 
   return (
+    <>
     <header
       className={`sticky top-0 z-40 w-full border-b bg-[#F5F7EB]/95 backdrop-blur transition-colors duration-300 ${scrolled ? "border-[#DDE4CB]" : "border-transparent"
         }`}
@@ -229,68 +240,30 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className={`inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-md text-[#283213] hover:bg-[#EAF0D8] lg:hidden ${focusRing}`}
+            className={`group inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg border border-[#DDE4CB] bg-white/70 text-[#283213] transition-colors hover:border-[#A5C639] hover:bg-[#EAF0D8] active:bg-[#A5C639] lg:hidden ${focusRing}`}
           >
-            <svg
-              viewBox="0 0 24 24"
-              className="h-5 w-5"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.75"
-              strokeLinecap="round"
+            <span
               aria-hidden="true"
+              className="relative flex h-4 w-5 flex-col items-end justify-between"
             >
-              {open ? (
-                <path d="M6 6l12 12M18 6L6 18" />
-              ) : (
-                <path d="M4 8h16M4 16h16" />
-              )}
-            </svg>
+              <span
+                className={`h-0.5 w-full rounded-full bg-current transition-transform duration-300 motion-reduce:transition-none ${
+                  open ? "translate-y-[7px] rotate-45" : ""
+                }`}
+              />
+              <span
+                className={`h-0.5 rounded-full bg-current transition-all duration-300 motion-reduce:transition-none ${
+                  open ? "w-full opacity-0" : "w-3/5 group-hover:w-full"
+                }`}
+              />
+              <span
+                className={`h-0.5 w-full rounded-full bg-current transition-transform duration-300 motion-reduce:transition-none ${
+                  open ? "-translate-y-[7px] -rotate-45" : ""
+                }`}
+              />
+            </span>
           </button>
         </div>
-      </div>
-
-      {/* Panel mobile */}
-      <div
-        id="mobile-menu"
-        hidden={!open}
-        className="border-t border-[#DDE4CB] bg-[#F5F7EB] lg:hidden"
-      >
-        <nav
-          aria-label="Mobile navigation"
-          className="mx-auto max-w-[1280px] px-4 py-4 md:px-10"
-        >
-          <ul className="border-t border-[#DDE4CB]">
-            {NAV_ITEMS.map(({ key, href }) => {
-              const active = isActive(href);
-              return (
-                <li key={key} className="border-b border-[#DDE4CB]">
-                  <Link
-                    href={href}
-                    aria-current={active ? "page" : undefined}
-                    className={`flex items-center justify-between border-l-2 py-4 pl-4 text-[17px] ${focusRing} ${active
-                        ? "border-l-[#8AA52A] font-semibold text-[#283213]"
-                        : "border-l-transparent text-[#3E4630]"
-                      }`}
-                  >
-                    {t[key]}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-
-          <div className="mt-5 flex items-center justify-between gap-4">
-            <button
-              type="button"
-              onClick={() => goTo("/contact")}
-              className={`inline-flex h-11 cursor-pointer items-center rounded-md bg-[#3C4A1C] px-6 text-[15px] font-medium text-white ${focusRing}`}
-            >
-              {t.contact}
-            </button>
-            <div className="sm:hidden">{LanguageSwitcher}</div>
-          </div>
-        </nav>
       </div>
 
       {/* Mega menu desktop */}
@@ -391,5 +364,71 @@ export function Navbar({ locale, onLocaleChange, onJumpToPage }: NavbarProps) {
         </>
       )}
     </header>
+
+      {/* Panel mobile (drawer geser dari kanan) */}
+      <div
+        aria-hidden="true"
+        onClick={closeAll}
+        className={`fixed inset-x-0 bottom-0 top-16 z-30 bg-[#222B10]/45 backdrop-blur-sm transition-opacity duration-300 motion-reduce:transition-none lg:hidden ${
+          open ? "opacity-100" : "pointer-events-none opacity-0"
+        }`}
+      />
+
+      <aside
+        id="mobile-menu"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Mobile navigation"
+        inert={!open}
+        className={`fixed bottom-0 right-0 top-16 z-40 flex w-[86%] max-w-sm flex-col overflow-y-auto border-l border-[#DDE4CB] bg-[#F5F7EB] px-5 py-6 shadow-[-16px_0_40px_rgba(34,43,16,0.18)] transition-transform duration-300 ease-out motion-reduce:transition-none lg:hidden ${
+          open ? "translate-x-0" : "translate-x-full"
+        }`}
+      >
+        <nav
+          aria-label="Mobile navigation"
+          className="flex flex-1 flex-col"
+        >
+          <ul className="space-y-1">
+            {NAV_ITEMS.map(({ key, href }, idx) => {
+              const active = isActive(href);
+              return (
+                <li key={key} className="border-b border-[#DDE4CB]">
+                  <Link
+                    href={href}
+                    onClick={closeAll}
+                    aria-current={active ? "page" : undefined}
+                    className={`flex items-center justify-between rounded-md px-3 py-4 text-[17px] transition-colors ${focusRing} ${active
+                        ? "bg-[#EAF0D8] font-semibold text-[#283213]"
+                        : "text-[#3E4630] hover:bg-[#EAF0D8]/60 hover:text-[#283213]"
+                      }`}
+                  >
+                    <span>{t[key]}</span>
+                    <span
+                      aria-hidden="true"
+                      className={`font-mono-tech text-[11px] ${
+                        active ? "text-[#708820]" : "text-[#8B9279]"
+                      }`}
+                    >
+                      0{idx + 1}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className="mt-auto space-y-4 pt-6">
+            <button
+              type="button"
+              onClick={() => goTo("/contact")}
+              className={`inline-flex h-11 w-full cursor-pointer items-center justify-center rounded-md bg-[#3C4A1C] px-6 text-[15px] font-medium text-white transition-colors hover:bg-[#283213] ${focusRing}`}
+            >
+              {t.contact}
+            </button>
+            {LanguageSwitcher}
+          </div>
+        </nav>
+      </aside>
+    </>
   );
 }

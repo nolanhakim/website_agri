@@ -9,6 +9,7 @@ function RenderPage() {
   const params = useSearchParams();
   const locale = (params.get("locale") || "EN") as Locale;
   const page = Math.max(1, Math.min(12, Number(params.get("page")) || 1));
+  const portrait = params.get("ratio") === "portrait";
 
   const content = useMemo(() => {
     const sheets = buildMagazineSheets({
@@ -25,7 +26,10 @@ function RenderPage() {
       data-page-root
       dir="ltr"
       className="magazine-paper rounded-lg border border-[#DEE5CE]/90 overflow-hidden"
-      style={{ width: 1440, height: 1080 }}
+      style={{
+        width: portrait ? 540 : 1440,
+        height: portrait ? 720 : 1080,
+      }}
     >
       {content}
     </div>
